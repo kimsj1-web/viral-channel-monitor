@@ -111,7 +111,7 @@ var SUPA_KEY="sb_publishable_ZWCmMNsV1La-yMawjhzUtg_FWQp7-O1";
 var SB=window.supabase.createClient(SUPA_URL,SUPA_KEY);
 /* ===== R2 파일 저장 (팀 공유) ===== */
 var FN_BASE=SUPA_URL+"/functions/v1";     // Edge Functions
-var FILE_TTL_MS=6*3600*1000;              // 업로드 후 6시간 유지
+var FILE_TTL_MS=12*3600*1000;             // 업로드 후 12시간 유지
 
 var $=function(id){return document.getElementById(id);};
 function toast(m){var t=$('toast');t.textContent=m;t.classList.add('show');clearTimeout(t._t);t._t=setTimeout(function(){t.classList.remove('show');},2200);}
@@ -140,24 +140,25 @@ async function dbSet(k,v){var r=await SB.from('store').upsert({k:k,v:v},{onConfl
 
 /* ── R2 업로드/다운로드 ───────────────────────────── */
 function safeName(n){return String(n||'file').replace(/[^\w.\-]+/g,'_').slice(0,80);}
-async function r2sign(key){
+async function r2sign(key,contentType){
   var r=await fetch(FN_BASE+'/r2-sign',{method:'POST',
     headers:{'Content-Type':'application/json','Authorization':'Bearer '+SUPA_KEY,'apikey':SUPA_KEY},
-    body:JSON.stringify({key:key})});
+    body:JSON.stringify({key:key,contentType:contentType})});
   var d=await r.json().catch(function(){return {};});
   if(!r.ok||d.error||!d.url)throw new Error(d.error||('서명 실패('+r.status+')'));
   return d;
 }
 async function uploadToR2(file,mid){
+  var ct=file.type||'application/octet-stream';   // 서명·전송에 같은 값 사용(400 방지)
   var key='pkg/'+DATE+'/'+mid+'/'+uid()+'_'+safeName(file.name);
-  var sig=await r2sign(key);
-  var put=await fetch(sig.url,{method:'PUT',body:file});
+  var sig=await r2sign(key,ct);
+  var put=await fetch(sig.url,{method:'PUT',headers:{'Content-Type':ct},body:file});
   if(!put.ok)throw new Error('R2 업로드 실패('+put.status+')');
   return {name:file.name,size:file.size||0,url:sig.publicUrl,key:key,ts:Date.now()};
 }
 async function fetchBlob(url){var r=await fetch(url);if(!r.ok)throw new Error('파일 다운로드 실패('+r.status+')');return await r.blob();}
 
-/* 업로드 후 6시간 지난 파일 메타는 화면에서 제외(실제 삭제는 서버 청소가 담당) */
+/* 업로드 후 12시간 지난 파일 메타는 화면에서 제외(실제 삭제는 서버 청소가 담당) */
 function pruneExpired(){
   var cut=Date.now()-FILE_TTL_MS;
   if(FILES.body)Object.keys(FILES.body).forEach(function(mid){
@@ -558,7 +559,7 @@ async function init(){
     PLAN=await dbGet('plan:'+DATE)||{date:DATE,materials:[]};
     COMPANY_OVERRIDE=await dbGet('company_overrides')||{};
     await loadState();   // 파일·배정을 팀 공유 저장소에서 불러옴
-    $('status').textContent='['+mmdd(DATE)+'] 팀 공유 · 올린 파일은 6시간 유지됩니다';
+    $('status').textContent='['+mmdd(DATE)+'] 팀 공유 · 올린 파일은 12시간 유지됩니다';
   }catch(e){await loadState();$('status').textContent='불러오기 실패 — 네트워크/권한 확인';}
   render();
 }
