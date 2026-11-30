@@ -109,6 +109,9 @@ a.back{color:var(--accent);text-decoration:none;font-size:13px}
 var SUPA_URL="https://nmsrzdlgmaaqqcalfbhr.supabase.co";
 var SUPA_KEY="sb_publishable_ZWCmMNsV1La-yMawjhzUtg_FWQp7-O1";
 var SB=window.supabase.createClient(SUPA_URL,SUPA_KEY);
+/* ===== R2 파일 저장 (팀 공유) ===== */
+var FN_BASE=SUPA_URL+"/functions/v1";     // Edge Functions
+var FILE_TTL_MS=6*3600*1000;              // 업로드 후 6시간 유지
 
 var $=function(id){return document.getElementById(id);};
 function toast(m){var t=$('toast');t.textContent=m;t.classList.add('show');clearTimeout(t._t);t._t=setTimeout(function(){t.classList.remove('show');},2200);}
@@ -120,10 +123,11 @@ function extOf(name){var m=/\.([a-z0-9]+)$/i.exec(name||'');return m?m[1].toLowe
 function fmtSize(b){if(b>=1e9)return (b/1e9).toFixed(2)+'GB';if(b>=1e6)return Math.round(b/1e6)+'MB';return Math.max(1,Math.round(b/1e3))+'KB';}
 
 var DATE=todayKST(), ACCOUNTS=[], PLAN=null;
-/* 텍스트 상태(캡션/해시태그/표지카피/배정)는 날짜별로 localStorage에 저장 — 파일은 세션 메모리에만 */
+/* 캡션/해시태그/표지카피/배정/파일메타를 날짜별로 Supabase store에 저장(팀 공유) + localStorage 캐시 */
 var STATE={materials:{}};
-/* 메모리 보관 파일: body[mid]=[File...], cover[coverId]=File */
+/* 파일은 R2에 올리고 메타만 보관(팀 공유): body[mid]=[{name,size,url,key,ts}...], cover[coverId]={...} */
 var FILES={body:{},cover:{}};
+var _uploading=0;   // 업로드 진행 중 개수(동기화 폴링 일시중지용)
 /* ZIP 포함 선택(세션) : materialId -> true */
 var SEL={};
 /* 업체 매핑 (index.html과 동일) + 팝업에서 저장한 오버라이드(Supabase) */
@@ -132,10 +136,62 @@ var COMPANY_OVERRIDE={};
 function companyOf(name){return COMPANY_OVERRIDE[name]||COMPANY_BY_ACCOUNT[name]||'(업체 미지정)';}
 
 async function dbGet(k){var r=await SB.from('store').select('v').eq('k',k).maybeSingle();if(r.error)throw r.error;return r.data?r.data.v:null;}
+async function dbSet(k,v){var r=await SB.from('store').upsert({k:k,v:v},{onConflict:'k'});if(r.error)throw r.error;}
+
+/* ── R2 업로드/다운로드 ───────────────────────────── */
+function safeName(n){return String(n||'file').replace(/[^\w.\-]+/g,'_').slice(0,80);}
+async function r2sign(key){
+  var r=await fetch(FN_BASE+'/r2-sign',{method:'POST',
+    headers:{'Content-Type':'application/json','Authorization':'Bearer '+SUPA_KEY,'apikey':SUPA_KEY},
+    body:JSON.stringify({key:key})});
+  var d=await r.json().catch(function(){return {};});
+  if(!r.ok||d.error||!d.url)throw new Error(d.error||('서명 실패('+r.status+')'));
+  return d;
+}
+async function uploadToR2(file,mid){
+  var key='pkg/'+DATE+'/'+mid+'/'+uid()+'_'+safeName(file.name);
+  var sig=await r2sign(key);
+  var put=await fetch(sig.url,{method:'PUT',body:file});
+  if(!put.ok)throw new Error('R2 업로드 실패('+put.status+')');
+  return {name:file.name,size:file.size||0,url:sig.publicUrl,key:key,ts:Date.now()};
+}
+async function fetchBlob(url){var r=await fetch(url);if(!r.ok)throw new Error('파일 다운로드 실패('+r.status+')');return await r.blob();}
+
+/* 업로드 후 6시간 지난 파일 메타는 화면에서 제외(실제 삭제는 서버 청소가 담당) */
+function pruneExpired(){
+  var cut=Date.now()-FILE_TTL_MS;
+  if(FILES.body)Object.keys(FILES.body).forEach(function(mid){
+    FILES.body[mid]=(FILES.body[mid]||[]).filter(function(f){return !f||!f.ts||f.ts>=cut;});
+  });
+  if(FILES.cover)Object.keys(FILES.cover).forEach(function(cid){
+    var f=FILES.cover[cid];if(f&&f.ts&&f.ts<cut)delete FILES.cover[cid];
+  });
+}
 function acctById(id){for(var i=0;i<ACCOUNTS.length;i++){if(ACCOUNTS[i].id===id)return ACCOUNTS[i];}return null;}
 function stKey(){return 'pkg:'+DATE;}
-function loadState(){try{STATE=JSON.parse(localStorage.getItem(stKey())||'null')||{materials:{}};}catch(e){STATE={materials:{}};}if(!STATE.materials)STATE.materials={};}
-function saveState(){try{localStorage.setItem(stKey(),JSON.stringify(STATE));}catch(e){}}
+function _applyPkg(pkg){
+  pkg=pkg||{};
+  STATE={materials:pkg.materials||{}};
+  FILES=pkg.files||{body:{},cover:{}};
+  if(!FILES.body)FILES.body={};
+  if(!FILES.cover)FILES.cover={};
+  pruneExpired();
+}
+/* store(팀 공유) 우선, 없으면 localStorage 폴백 */
+async function loadState(){
+  var pkg=null;
+  try{pkg=await dbGet(stKey());}catch(e){}
+  if(!pkg){try{pkg=JSON.parse(localStorage.getItem(stKey())||'null');}catch(e){}}
+  _applyPkg(pkg||{materials:{},files:{body:{},cover:{}}});
+}
+var _lastEdit=0,_saveTimer=null;
+function saveState(){
+  _lastEdit=Date.now();
+  var pkg={materials:STATE.materials,files:FILES};
+  try{localStorage.setItem(stKey(),JSON.stringify(pkg));}catch(e){}   // 로컬 캐시(즉시)
+  clearTimeout(_saveTimer);
+  _saveTimer=setTimeout(function(){dbSet(stKey(),pkg).catch(function(){});},700); // 서버(팀 공유, 디바운스)
+}
 
 /* 소재별 상태 보장 (없으면 표지 2이미지+2텍스트로 기본 생성) */
 function matState(mid){
@@ -254,7 +310,7 @@ function render(){
     var covers=coversOf(s).map(function(c){
       var isImg=c.type==='image';
       var file=FILES.cover[c.id];
-      var thumb=file?'<img class="thumb" src="'+URL.createObjectURL(file)+'">':'';
+      var thumb=file?'<img class="thumb" src="'+esc(file.url)+'">':'';
       var up=isImg?('<div class="drop" data-act="coverdrop" data-cid="'+c.id+'">'+(file?('✓ '+esc(file.name)):'표지 이미지 끌어다 놓기 / 클릭')+'</div>'):'';
       return '<div class="cover">'+
         '<div class="ch">'+thumb+
@@ -338,8 +394,8 @@ function footInfo(){
 document.addEventListener('click',function(e){
   var t=e.target.closest('[data-act]');if(!t)return;var act=t.getAttribute('data-act');
   if(act==='bodydrop'){pickFiles(true,function(fs){addBody(t.getAttribute('data-mid'),fs);});}
-  else if(act==='coverdrop'){pickFiles(false,function(fs){if(fs[0]){FILES.cover[t.getAttribute('data-cid')]=fs[0];render();}});}
-  else if(act==='delbody'){var mid=t.getAttribute('data-mid');FILES.body[mid].splice(+t.getAttribute('data-i'),1);render();}
+  else if(act==='coverdrop'){var cid=t.getAttribute('data-cid');pickFiles(false,function(fs){if(fs[0])addCover(cid,fs[0]);});}
+  else if(act==='delbody'){var mid=t.getAttribute('data-mid');FILES.body[mid].splice(+t.getAttribute('data-i'),1);saveState();render();}
   else if(act==='addcover'){var s=matState(t.getAttribute('data-mid'));s.covers.push({id:uid(),type:t.getAttribute('data-type'),copy:''});saveState();render();}
   else if(act==='delcover'){var cid=t.getAttribute('data-cid');removeCover(cid);}
   else if(act==='applyall'){applyAll(t.getAttribute('data-mid'));}
@@ -360,12 +416,31 @@ document.addEventListener('change',function(e){
     saveState();render();}
   else if(act==='covertype'){setCover(t.getAttribute('data-cid'),'type',t.value);saveState();render();}
   else if(act==='selmat'){SEL[t.getAttribute('data-mid')]=t.checked;footInfo();}
-  else if(act==='copybody'){var src=t.value;if(src){FILES.body[t.getAttribute('data-mid')]=(FILES.body[src]||[]).slice();render();}}
+  else if(act==='copybody'){var src=t.value;if(src){FILES.body[t.getAttribute('data-mid')]=(FILES.body[src]||[]).slice();saveState();render();}}
 });
 
 function setCover(cid,field,val){var mats=shownMaterials();for(var i=0;i<mats.length;i++){var s=matState(mats[i].id);var c=coverById(s,cid);if(c){c[field]=val;return;}}}
 function removeCover(cid){var mats=shownMaterials();for(var i=0;i<mats.length;i++){var s=matState(mats[i].id);var idx=s.covers.findIndex(function(c){return c.id===cid;});if(idx>=0){s.covers.splice(idx,1);delete FILES.cover[cid];for(var k in s.assign){if(s.assign[k]===cid)delete s.assign[k];}saveState();render();return;}}}
-function addBody(mid,fs){if(!FILES.body[mid])FILES.body[mid]=[];fs.forEach(function(f){FILES.body[mid].push(f);});render();}
+/* R2 업로드: 본문/영상 파일 여러 개 */
+async function addBody(mid,fs){
+  if(!FILES.body[mid])FILES.body[mid]=[];
+  _uploading++;var ok=0,fail=0;
+  for(var i=0;i<fs.length;i++){
+    toast('업로드 중… '+(i+1)+'/'+fs.length);
+    try{var meta=await uploadToR2(fs[i],mid);FILES.body[mid].push(meta);ok++;saveState();render();}
+    catch(e){fail++;toast('업로드 실패: '+(e.message||e));}
+  }
+  _uploading--;
+  toast(fail?('완료 '+ok+'개 · 실패 '+fail+'개'):(ok+'개 업로드 완료'));
+}
+/* R2 업로드: 표지 이미지 1개 */
+async function addCover(cid,file){
+  _uploading++;
+  toast('표지 업로드 중…');
+  try{var meta=await uploadToR2(file,'cover');FILES.cover[cid]=meta;saveState();render();toast('표지 업로드 완료');}
+  catch(e){toast('표지 업로드 실패: '+(e.message||e));}
+  _uploading--;
+}
 function applyAll(mid){var src=matState(mid);shownMaterials().forEach(function(m){var s=matState(m.id);s.caption=src.caption;s.hashtag=src.hashtag;});saveState();render();toast('전체 소재에 캡션·해시태그 적용됨');}
 
 /* 파일 선택 헬퍼 */
@@ -376,7 +451,7 @@ document.addEventListener('dragleave',function(e){var d=e.target.closest('.drop'
 document.addEventListener('drop',function(e){var d=e.target.closest('.drop');if(!d)return;e.preventDefault();d.classList.remove('hot');
   var fs=Array.prototype.slice.call(e.dataTransfer.files);if(!fs.length)return;var act=d.getAttribute('data-act');
   if(act==='bodydrop')addBody(d.getAttribute('data-mid'),fs);
-  else if(act==='coverdrop'){FILES.cover[d.getAttribute('data-cid')]=fs[0];render();}
+  else if(act==='coverdrop'){if(fs[0])addCover(d.getAttribute('data-cid'),fs[0]);}
 });
 
 /* ===== ZIP 생성 ===== */
@@ -437,31 +512,33 @@ async function buildZip(mids){
   btn.disabled=true;sbtn.disabled=true;prog.classList.add('show');bar.style.width='0';
   try{
     // [날짜]/[업체 날짜]/계정/파일  (중첩 zip은 용량 2배라 제외)
-    entries.forEach(function(j){
+    for(var ei=0;ei<entries.length;ei++){
+      var j=entries[ei];
       var dmmdd=mmdd(j.date), dtag=dmmdd.replace('.','');
       var safe=String(j.co).replace(/[\/\\:*?"<>|]/g,'_').trim();
       var folder=zip.folder('['+dmmdd+']').folder('['+safe+' '+dtag+']').folder(j.a.name);
-      addAcctFiles(folder, j.s, j.body, j.a, j.video);
-    });
-    var blob=await zip.generateAsync({type:'blob',compression:'STORE'},function(md){bar.style.width=(md.percent|0)+'%';});
+      bar.style.width=Math.round(ei/entries.length*60)+'%';   // 수집 60%까지
+      await addAcctFiles(folder, j.s, j.body, j.a, j.video);
+    }
+    var blob=await zip.generateAsync({type:'blob',compression:'STORE'},function(md){bar.style.width=(60+((md.percent|0)*0.4|0))+'%';});
     var url=URL.createObjectURL(blob);var a=document.createElement('a');a.href=url;a.download=zipName;document.body.appendChild(a);a.click();a.remove();
     setTimeout(function(){URL.revokeObjectURL(url);},4000);
     toast('ZIP 생성 완료 — 다운로드를 확인하세요');
   }catch(err){toast('ZIP 생성 실패: '+err.message);}
   finally{btn.disabled=false;sbtn.disabled=false;setTimeout(function(){prog.classList.remove('show');bar.style.width='0';},800);}
 }
-/* 한 계정 폴더에 본문 + 표지(이미지) + caption_hashtag.txt 채우기 */
-function addAcctFiles(folder, s, body, a, video){
+/* 한 계정 폴더에 본문 + 표지(이미지) + caption_hashtag.txt 채우기 (R2에서 받아옴) */
+async function addAcctFiles(folder, s, body, a, video){
   if(video){   // 영상: 배정된 영상 1개 + 캡션·해시태그 두 줄만 (표지 없음)
     var fn=s.vmap&&s.vmap[a.name];
     var vf=fn?body.filter(function(f){return f.name===fn;})[0]:null;
-    if(vf)folder.file(vf.name,vf);
+    if(vf)folder.file(vf.name, await fetchBlob(vf.url));
     folder.file('caption_hashtag.txt','캡션 : '+s.caption+'\r\n해시태그 :'+s.hashtag);
     return;
   }
-  body.forEach(function(file){folder.file(file.name,file);});
+  for(var i=0;i<body.length;i++){folder.file(body[i].name, await fetchBlob(body[i].url));}
   var c=coverById(s,resolveCoverId(s,a));
-  if(c&&c.type==='image'){var cf=FILES.cover[c.id];if(cf)folder.file('1.cover.'+extOf(cf.name),cf);}
+  if(c&&c.type==='image'){var cf=FILES.cover[c.id];if(cf)folder.file('1.cover.'+extOf(cf.name), await fetchBlob(cf.url));}
   folder.file('caption_hashtag.txt','표지 카피: '+(c?c.copy:'')+'\r\n캡션 : '+s.caption+'\r\n해시태그 :'+s.hashtag);
 }
 $('zipBtn').addEventListener('click',function(){buildZip();});
@@ -476,15 +553,25 @@ $('datePick').addEventListener('change',function(){location.href='package.html?d
 async function init(){
   var q=new URLSearchParams(location.search);DATE=q.get('date')||todayKST();
   $('datePick').value=DATE;
-  loadState();
   try{
     ACCOUNTS=await dbGet('accounts')||[];
     PLAN=await dbGet('plan:'+DATE)||{date:DATE,materials:[]};
     COMPANY_OVERRIDE=await dbGet('company_overrides')||{};
-    $('status').textContent='['+mmdd(DATE)+'] 배정 불러옴 · 본문/표지 이미지는 새로고침하면 다시 올려야 해요(텍스트는 저장됨)';
-  }catch(e){$('status').textContent='불러오기 실패 — 네트워크/권한 확인';}
+    await loadState();   // 파일·배정을 팀 공유 저장소에서 불러옴
+    $('status').textContent='['+mmdd(DATE)+'] 팀 공유 · 올린 파일은 6시간 유지됩니다';
+  }catch(e){await loadState();$('status').textContent='불러오기 실패 — 네트워크/권한 확인';}
   render();
 }
+/* 팀 동기화: 다른 팀원이 올린 파일/배정을 주기적으로 반영 (내 편집/업로드 중엔 건너뜀) */
+setInterval(async function(){
+  if(_uploading>0)return;
+  if(Date.now()-_lastEdit<4000)return;
+  try{
+    var pkg=await dbGet(stKey());
+    if(pkg){var before=JSON.stringify({m:STATE.materials,f:FILES});_applyPkg(pkg);
+      if(JSON.stringify({m:STATE.materials,f:FILES})!==before)render();}
+  }catch(e){}
+},5000);
 init();
 </script>
 </body>
