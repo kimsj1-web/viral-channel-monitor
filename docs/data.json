@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-03T20:30:36.714956+00:00",
-  "updated_kst": "2026-12-04 05:35",
+  "updated_at": "2026-12-03T21:57:26.527071+00:00",
+  "updated_kst": "2026-12-04 07:02",
   "engage_updated_kst": "2026-12-04 05:35",
-  "video_updated_kst": "2026-12-03 03:04",
+  "video_updated_kst": "2026-12-04 07:02",
   "lookback_days": 7,
   "channels": [
     {
@@ -2273,7 +2273,7 @@
     },
     {
       "username": "ourdays_pick",
-      "followers": 101706,
+      "followers": 101705,
       "posts_7d": 27,
       "avg_likes": 721,
       "avg_comments": 183,
@@ -2444,26 +2444,26 @@
           "permalink": "https://www.instagram.com/p/Dgd33c0ExCM/"
         }
       ],
-      "view_median": 38485,
-      "reels_used": 16,
+      "view_median": 38836,
+      "reels_used": 15,
       "top_reels": [
         {
-          "views": 245989,
+          "views": 245992,
           "date": "2026-11-12",
           "permalink": "https://www.instagram.com/reel/DfoxgXVBmM8/"
         },
         {
-          "views": 49672,
-          "date": "2026-10-15",
-          "permalink": "https://www.instagram.com/reel/Degn2Fshnr2/"
-        },
-        {
-          "views": 49459,
+          "views": 49751,
           "date": "2026-11-28",
           "permalink": "https://www.instagram.com/reel/DgR-TvlBysY/"
         },
         {
-          "views": 44941,
+          "views": 49701,
+          "date": "2026-10-15",
+          "permalink": "https://www.instagram.com/reel/Degn2Fshnr2/"
+        },
+        {
+          "views": 44973,
           "date": "2026-11-06",
           "permalink": "https://www.instagram.com/reel/DfZG_VrBu0z/"
         },
@@ -2891,7 +2891,7 @@
     },
     {
       "username": "hana.humor",
-      "followers": 100180,
+      "followers": 100178,
       "posts_7d": 1,
       "avg_likes": 437,
       "avg_comments": 6,
@@ -2906,33 +2906,33 @@
           "permalink": "https://www.instagram.com/p/DgcYxMVE13u/"
         }
       ],
-      "view_median": 88544,
+      "view_median": 88742,
       "reels_used": 20,
       "top_reels": [
         {
-          "views": 108417,
+          "views": 108719,
           "date": "2026-11-30",
           "permalink": "https://www.instagram.com/reel/DgXnjOAzqRw/"
         },
         {
-          "views": 107579,
+          "views": 107676,
           "date": "2026-11-25",
           "permalink": "https://www.instagram.com/reel/DgKTvYgzwk6/"
         },
         {
-          "views": 101081,
+          "views": 101136,
           "date": "2026-11-20",
           "permalink": "https://www.instagram.com/reel/Df9JDztToQL/"
         },
         {
-          "views": 97964,
-          "date": "2026-11-27",
-          "permalink": "https://www.instagram.com/reel/DgO8RMyTEe6/"
-        },
-        {
-          "views": 97372,
+          "views": 99321,
           "date": "2026-12-01",
           "permalink": "https://www.instagram.com/reel/DgZd3_IzfXb/"
+        },
+        {
+          "views": 98139,
+          "date": "2026-11-27",
+          "permalink": "https://www.instagram.com/reel/DgO8RMyTEe6/"
         }
       ],
       "error": null
@@ -2954,31 +2954,31 @@
           "permalink": "https://www.instagram.com/p/DgZ1SOPn4YL/"
         }
       ],
-      "view_median": 66132,
+      "view_median": 66146,
       "reels_used": 20,
       "top_reels": [
         {
-          "views": 92534,
+          "views": 92702,
           "date": "2026-11-30",
           "permalink": "https://www.instagram.com/reel/DgXJmTavLs-/"
         },
         {
-          "views": 88439,
+          "views": 88513,
           "date": "2026-11-25",
           "permalink": "https://www.instagram.com/reel/DgKTF4QPiBF/"
         },
         {
-          "views": 80619,
+          "views": 81161,
           "date": "2026-12-01",
           "permalink": "https://www.instagram.com/reel/DgZveFevI4o/"
         },
         {
-          "views": 79672,
+          "views": 79680,
           "date": "2026-11-12",
           "permalink": "https://www.instagram.com/reel/Dfop_3yv5dZ/"
         },
         {
-          "views": 79352,
+          "views": 79450,
           "date": "2026-11-20",
           "permalink": "https://www.instagram.com/reel/Df9j1gxPrWR/"
         }
@@ -3048,36 +3048,36 @@
       "reels_used": 20,
       "top_reels": [
         {
-          "views": 80873,
+          "views": 81226,
           "date": "2026-11-11",
           "permalink": "https://www.instagram.com/reel/DfloP3bSAXj/"
         },
         {
-          "views": 72550,
+          "views": 73101,
+          "date": "2026-12-02",
+          "permalink": "https://www.instagram.com/reel/DgbTXXmSzLn/"
+        },
+        {
+          "views": 72709,
           "date": "2026-11-27",
           "permalink": "https://www.instagram.com/reel/DgPZQgBSS1G/"
         },
         {
-          "views": 68811,
+          "views": 68847,
           "date": "2026-11-21",
           "permalink": "https://www.instagram.com/reel/DgAE1Dcy_Vk/"
         },
         {
-          "views": 65742,
+          "views": 65749,
           "date": "2026-10-19",
           "permalink": "https://www.instagram.com/reel/DeqqMujyYCP/"
-        },
-        {
-          "views": 65332,
-          "date": "2026-10-28",
-          "permalink": "https://www.instagram.com/reel/DfBaytRy6Gw/"
         }
       ],
       "error": null
     },
     {
       "username": "nato.tip",
-      "followers": 55878,
+      "followers": 55876,
       "posts_7d": 3,
       "avg_likes": 212,
       "avg_comments": 4,
@@ -3104,16 +3104,16 @@
           "permalink": "https://www.instagram.com/p/Dgck7CWEkP7/"
         }
       ],
-      "view_median": 47846,
+      "view_median": 48840,
       "reels_used": 20,
       "top_reels": [
         {
-          "views": 102029,
+          "views": 102031,
           "date": "2026-10-22",
           "permalink": "https://www.instagram.com/reel/DeygJJbyWcw/"
         },
         {
-          "views": 81926,
+          "views": 82422,
           "date": "2026-10-30",
           "permalink": "https://www.instagram.com/reel/DfHfQ6_S-gz/"
         },
@@ -3123,12 +3123,12 @@
           "permalink": "https://www.instagram.com/reel/Dfq0c-dy4Hc/"
         },
         {
-          "views": 63560,
+          "views": 63586,
           "date": "2026-11-29",
           "permalink": "https://www.instagram.com/reel/DgUeiKmSXq7/"
         },
         {
-          "views": 59311,
+          "views": 59312,
           "date": "2026-11-05",
           "permalink": "https://www.instagram.com/reel/DfV2oVeym28/"
         }
@@ -3690,7 +3690,7 @@
           "permalink": "https://www.instagram.com/p/Dgcb-YPEsTp/"
         }
       ],
-      "view_median": 57536,
+      "view_median": 58424,
       "reels_used": 20,
       "top_reels": [
         {
@@ -3699,22 +3699,22 @@
           "permalink": "https://www.instagram.com/reel/DfrOdE-JpPU/"
         },
         {
-          "views": 77124,
+          "views": 77891,
           "date": "2026-12-01",
           "permalink": "https://www.instagram.com/reel/DgZfzTupdU0/"
         },
         {
-          "views": 72648,
+          "views": 72649,
           "date": "2026-11-07",
           "permalink": "https://www.instagram.com/reel/DfcEfZQJ04M/"
         },
         {
-          "views": 71723,
+          "views": 71771,
           "date": "2026-11-23",
           "permalink": "https://www.instagram.com/reel/DgFEaIryaY4/"
         },
         {
-          "views": 67942,
+          "views": 68083,
           "date": "2026-11-28",
           "permalink": "https://www.instagram.com/reel/DgSRAeWSnTB/"
         }
@@ -4127,7 +4127,7 @@
     },
     {
       "username": "mukddoonge",
-      "followers": 70775,
+      "followers": 70776,
       "posts_7d": 35,
       "avg_likes": 225,
       "avg_comments": 14,
@@ -4346,21 +4346,21 @@
           "permalink": "https://www.instagram.com/p/DgdyfYvEgZ5/"
         }
       ],
-      "view_median": 31327,
+      "view_median": 31498,
       "reels_used": 16,
       "top_reels": [
         {
-          "views": 106563,
+          "views": 106668,
           "date": "2026-10-31",
           "permalink": "https://www.instagram.com/reel/DfJciO6htK5/"
         },
         {
-          "views": 106059,
+          "views": 106127,
           "date": "2026-11-05",
           "permalink": "https://www.instagram.com/reel/DfWoglkBs8l/"
         },
         {
-          "views": 47879,
+          "views": 47889,
           "date": "2026-11-12",
           "permalink": "https://www.instagram.com/reel/DfoqItthXuk/"
         },
@@ -4370,7 +4370,7 @@
           "permalink": "https://www.instagram.com/reel/DfO6HeFBNqF/"
         },
         {
-          "views": 38886,
+          "views": 39043,
           "date": "2026-11-25",
           "permalink": "https://www.instagram.com/reel/DgJZi8Fh7MX/"
         }
@@ -4379,7 +4379,7 @@
     },
     {
       "username": "hachuping_humor",
-      "followers": 46726,
+      "followers": 46725,
       "posts_7d": 3,
       "avg_likes": 157,
       "avg_comments": 3,
@@ -4406,16 +4406,16 @@
           "permalink": "https://www.instagram.com/p/DgfCMThEp2m/"
         }
       ],
-      "view_median": 53022,
+      "view_median": 53024,
       "reels_used": 20,
       "top_reels": [
         {
-          "views": 94542,
+          "views": 94543,
           "date": "2026-10-27",
           "permalink": "https://www.instagram.com/reel/De_lEmpyKt0/"
         },
         {
-          "views": 68716,
+          "views": 68739,
           "date": "2026-10-30",
           "permalink": "https://www.instagram.com/reel/DfGbKPySiDQ/"
         },
@@ -4430,7 +4430,7 @@
           "permalink": "https://www.instagram.com/reel/DfEUUBjSMWQ/"
         },
         {
-          "views": 62668,
+          "views": 62674,
           "date": "2026-11-29",
           "permalink": "https://www.instagram.com/reel/DgUeXUdSqpz/"
         }
@@ -4439,7 +4439,7 @@
     },
     {
       "username": "tree.tving",
-      "followers": 71630,
+      "followers": 71626,
       "posts_7d": 1,
       "avg_likes": 242,
       "avg_comments": 5,
@@ -4454,21 +4454,21 @@
           "permalink": "https://www.instagram.com/p/DgcZOxKEUpR/"
         }
       ],
-      "view_median": 68360,
+      "view_median": 68363,
       "reels_used": 20,
       "top_reels": [
         {
-          "views": 87090,
+          "views": 97577,
           "date": "2026-11-27",
           "permalink": "https://www.instagram.com/reel/DgPZ1ERPjOH/"
         },
         {
-          "views": 84699,
+          "views": 84732,
           "date": "2026-11-30",
           "permalink": "https://www.instagram.com/reel/DgXLh1tv561/"
         },
         {
-          "views": 84023,
+          "views": 84056,
           "date": "2026-11-26",
           "permalink": "https://www.instagram.com/reel/DgM5zEdPW-f/"
         },
@@ -4487,7 +4487,7 @@
     },
     {
       "username": "ddonutping_zzal",
-      "followers": 111218,
+      "followers": 111206,
       "posts_7d": 2,
       "avg_likes": 371,
       "avg_comments": 2,
@@ -4508,11 +4508,11 @@
           "permalink": "https://www.instagram.com/p/DgcNOQmESyP/"
         }
       ],
-      "view_median": 82080,
+      "view_median": 84810,
       "reels_used": 20,
       "top_reels": [
         {
-          "views": 132781,
+          "views": 132786,
           "date": "2026-11-07",
           "permalink": "https://www.instagram.com/reel/DfZ4eu9Jnp7/"
         },
@@ -4522,19 +4522,19 @@
           "permalink": "https://www.instagram.com/reel/DfuT2vFJkqb/"
         },
         {
-          "views": 108473,
+          "views": 108476,
           "date": "2026-11-26",
           "permalink": "https://www.instagram.com/reel/DgMumZPp3Hb/"
+        },
+        {
+          "views": 103416,
+          "date": "2026-12-02",
+          "permalink": "https://www.instagram.com/reel/Dgb9px-RhBm/"
         },
         {
           "views": 101810,
           "date": "2026-11-13",
           "permalink": "https://www.instagram.com/reel/Dfq0PUSpLIX/"
-        },
-        {
-          "views": 94796,
-          "date": "2026-11-14",
-          "permalink": "https://www.instagram.com/reel/DftIFXyJQEF/"
         }
       ],
       "error": null
@@ -4574,31 +4574,31 @@
           "permalink": "https://www.instagram.com/p/Dge-gACIIrV/"
         }
       ],
-      "view_median": 92426,
+      "view_median": 89670,
       "reels_used": 20,
       "top_reels": [
         {
-          "views": 439097,
-          "date": "2026-11-13",
-          "permalink": "https://www.instagram.com/reel/DfrXPqRug4w/"
-        },
-        {
-          "views": 183565,
+          "views": 183617,
           "date": "2026-11-22",
           "permalink": "https://www.instagram.com/reel/DgCaQbWOyfe/"
         },
         {
-          "views": 107570,
+          "views": 107781,
           "date": "2026-11-28",
           "permalink": "https://www.instagram.com/reel/DgReqXbOnrl/"
         },
         {
-          "views": 104918,
+          "views": 105879,
+          "date": "2026-12-02",
+          "permalink": "https://www.instagram.com/reel/DgbRSjEOY8L/"
+        },
+        {
+          "views": 105425,
           "date": "2026-11-30",
           "permalink": "https://www.instagram.com/reel/DgXJ5ohO3yj/"
         },
         {
-          "views": 101758,
+          "views": 101857,
           "date": "2026-11-24",
           "permalink": "https://www.instagram.com/reel/DgHsub8ubXz/"
         }
@@ -4607,7 +4607,7 @@
     },
     {
       "username": "luna.humor",
-      "followers": 101293,
+      "followers": 101292,
       "posts_7d": 9,
       "avg_likes": 299,
       "avg_comments": 6,
@@ -4670,31 +4670,31 @@
           "permalink": "https://www.instagram.com/p/DgevQi3H8Ah/"
         }
       ],
-      "view_median": 86538,
+      "view_median": 87442,
       "reels_used": 20,
       "top_reels": [
         {
-          "views": 208049,
+          "views": 208050,
           "date": "2026-11-13",
           "permalink": "https://www.instagram.com/reel/DfrWSktBpt_/"
         },
         {
-          "views": 132487,
+          "views": 132497,
           "date": "2026-11-11",
           "permalink": "https://www.instagram.com/reel/Dflo43qgHHl/"
         },
         {
-          "views": 129983,
+          "views": 130241,
           "date": "2026-11-24",
           "permalink": "https://www.instagram.com/reel/DgHmazmh0-j/"
         },
         {
-          "views": 115840,
+          "views": 116967,
           "date": "2026-12-01",
           "permalink": "https://www.instagram.com/reel/DgZcy4Vhc8A/"
         },
         {
-          "views": 113068,
+          "views": 113335,
           "date": "2026-11-25",
           "permalink": "https://www.instagram.com/reel/DgKLqWzBxgm/"
         }
@@ -4703,7 +4703,7 @@
     },
     {
       "username": "good_tip_magazine",
-      "followers": 105399,
+      "followers": 105391,
       "posts_7d": 9,
       "avg_likes": 310,
       "avg_comments": 5,
@@ -4766,31 +4766,31 @@
           "permalink": "https://www.instagram.com/p/DgeptHGoTHv/"
         }
       ],
-      "view_median": 83559,
+      "view_median": 83586,
       "reels_used": 20,
       "top_reels": [
         {
-          "views": 309015,
+          "views": 309034,
           "date": "2026-11-27",
           "permalink": "https://www.instagram.com/reel/DgO8nwqyDmD/"
         },
         {
-          "views": 119411,
+          "views": 119596,
           "date": "2026-11-28",
           "permalink": "https://www.instagram.com/reel/DgRHFLzytkh/"
         },
         {
-          "views": 113887,
+          "views": 113889,
           "date": "2026-11-14",
           "permalink": "https://www.instagram.com/reel/Dft1U_nKXU3/"
         },
         {
-          "views": 110030,
+          "views": 110042,
           "date": "2026-11-12",
           "permalink": "https://www.instagram.com/reel/Dfo5pYtq_gq/"
         },
         {
-          "views": 107079,
+          "views": 107091,
           "date": "2026-11-20",
           "permalink": "https://www.instagram.com/reel/Df9i2muqc8K/"
         }
@@ -4833,7 +4833,7 @@
     },
     {
       "username": "pangpang_one_",
-      "followers": 66960,
+      "followers": 66961,
       "posts_7d": 36,
       "avg_likes": 168,
       "avg_comments": 11,
@@ -5058,21 +5058,21 @@
           "permalink": "https://www.instagram.com/p/Dgd4DxXky5p/"
         }
       ],
-      "view_median": 22821,
+      "view_median": 22830,
       "reels_used": 3,
       "top_reels": [
         {
-          "views": 30138,
+          "views": 30295,
           "date": "2026-11-28",
           "permalink": "https://www.instagram.com/reel/DgR4fxwhP5e/"
         },
         {
-          "views": 22821,
+          "views": 22830,
           "date": "2026-10-29",
           "permalink": "https://www.instagram.com/reel/DfEmVgzTdl3/"
         },
         {
-          "views": 18472,
+          "views": 18758,
           "date": "2026-12-01",
           "permalink": "https://www.instagram.com/reel/DgZeYInBUhC/"
         }
@@ -5330,21 +5330,21 @@
           "permalink": "https://www.instagram.com/p/DgdwpSiE1Bc/"
         }
       ],
-      "view_median": 28816,
-      "reels_used": 19,
+      "view_median": 32454,
+      "reels_used": 17,
       "top_reels": [
         {
-          "views": 150900,
+          "views": 150929,
           "date": "2026-11-05",
           "permalink": "https://www.instagram.com/reel/DfWoiY6RHKv/"
         },
         {
-          "views": 84637,
+          "views": 84897,
           "date": "2026-11-26",
           "permalink": "https://www.instagram.com/reel/DgL9Ib0ReJz/"
         },
         {
-          "views": 49479,
+          "views": 49482,
           "date": "2026-11-04",
           "permalink": "https://www.instagram.com/reel/DfTUJVdzr-s/"
         },
@@ -5354,7 +5354,7 @@
           "permalink": "https://www.instagram.com/reel/DfUH9OvzYc2/"
         },
         {
-          "views": 43091,
+          "views": 43206,
           "date": "2026-11-25",
           "permalink": "https://www.instagram.com/reel/DgKMImyTQ10/"
         }
@@ -5956,33 +5956,33 @@
           "permalink": "https://www.instagram.com/p/Dgd8tNVCApb/"
         }
       ],
-      "view_median": 26726,
-      "reels_used": 6,
+      "view_median": 29876,
+      "reels_used": 5,
       "top_reels": [
         {
-          "views": 39384,
+          "views": 39387,
           "date": "2026-11-04",
           "permalink": "https://www.instagram.com/reel/DfUIRYpTcRT/"
         },
         {
-          "views": 29879,
+          "views": 30178,
           "date": "2026-11-29",
           "permalink": "https://www.instagram.com/reel/DgT0HjHhm8Y/"
         },
         {
-          "views": 29873,
+          "views": 29876,
           "date": "2026-11-03",
           "permalink": "https://www.instagram.com/reel/DfQ2WG0h8Aw/"
         },
         {
-          "views": 23579,
+          "views": 24270,
           "date": "2026-11-28",
           "permalink": "https://www.instagram.com/reel/DgR-0OShoEN/"
         },
         {
-          "views": 17463,
-          "date": "2026-10-30",
-          "permalink": "https://www.instagram.com/reel/DfHFf6VBDOk/"
+          "views": 16656,
+          "date": "2026-11-26",
+          "permalink": "https://www.instagram.com/reel/DgMo1TTT77R/"
         }
       ],
       "error": null
@@ -6331,7 +6331,7 @@
     },
     {
       "username": "tree.zzal",
-      "followers": 115244,
+      "followers": 115240,
       "posts_7d": 4,
       "avg_likes": 256,
       "avg_comments": 3,
@@ -6364,11 +6364,11 @@
           "permalink": "https://www.instagram.com/p/Dge0X3hmsxH/"
         }
       ],
-      "view_median": 82588,
+      "view_median": 82594,
       "reels_used": 20,
       "top_reels": [
         {
-          "views": 114348,
+          "views": 114360,
           "date": "2026-11-28",
           "permalink": "https://www.instagram.com/reel/DgSVAm_pnnq/"
         },
@@ -6378,19 +6378,19 @@
           "permalink": "https://www.instagram.com/reel/DftMpGLJ-7Z/"
         },
         {
-          "views": 95716,
-          "date": "2026-11-11",
-          "permalink": "https://www.instagram.com/reel/DflpJ2OJwKC/"
-        },
-        {
-          "views": 94679,
+          "views": 95093,
           "date": "2026-11-26",
           "permalink": "https://www.instagram.com/reel/DgMEoCupcNI/"
         },
         {
-          "views": 93942,
+          "views": 93948,
           "date": "2026-11-22",
           "permalink": "https://www.instagram.com/reel/DgCnRYIp8Pt/"
+        },
+        {
+          "views": 93824,
+          "date": "2026-12-02",
+          "permalink": "https://www.instagram.com/reel/DgbUq-uTlmQ/"
         }
       ],
       "error": null
@@ -6485,7 +6485,7 @@
     },
     {
       "username": "malangping_zzal",
-      "followers": 114451,
+      "followers": 114440,
       "posts_7d": 5,
       "avg_likes": 256,
       "avg_comments": 3,
@@ -6524,11 +6524,11 @@
           "permalink": "https://www.instagram.com/p/Dge0rNPmEI6/"
         }
       ],
-      "view_median": 80688,
+      "view_median": 80695,
       "reels_used": 20,
       "top_reels": [
         {
-          "views": 113723,
+          "views": 113743,
           "date": "2026-11-21",
           "permalink": "https://www.instagram.com/reel/Df_DKbuqqQV/"
         },
@@ -6543,7 +6543,7 @@
           "permalink": "https://www.instagram.com/reel/DfpKD06q_TE/"
         },
         {
-          "views": 97177,
+          "views": 97179,
           "date": "2026-11-25",
           "permalink": "https://www.instagram.com/reel/DgKWd5vqi9B/"
         },
@@ -6834,18 +6834,23 @@
           "permalink": "https://www.instagram.com/p/Dge0wAqoSVV/"
         }
       ],
-      "view_median": 68367,
+      "view_median": 67199,
       "reels_used": 20,
       "top_reels": [
         {
-          "views": 88519,
+          "views": 96391,
+          "date": "2026-11-27",
+          "permalink": "https://www.instagram.com/reel/DgPZm5sK6Iy/"
+        },
+        {
+          "views": 88598,
           "date": "2026-11-26",
           "permalink": "https://www.instagram.com/reel/DgM3Fc0qKrK/"
         },
         {
-          "views": 86438,
-          "date": "2026-11-27",
-          "permalink": "https://www.instagram.com/reel/DgPZm5sK6Iy/"
+          "views": 85539,
+          "date": "2026-11-30",
+          "permalink": "https://www.instagram.com/reel/DgXKM7ZKOSS/"
         },
         {
           "views": 84975,
@@ -6856,18 +6861,13 @@
           "views": 83237,
           "date": "2026-10-23",
           "permalink": "https://www.instagram.com/reel/De1Z0D3qSj0/"
-        },
-        {
-          "views": 80060,
-          "date": "2026-11-21",
-          "permalink": "https://www.instagram.com/reel/Df_Dpb0qPSF/"
         }
       ],
       "error": null
     },
     {
       "username": "chachaping_zzal",
-      "followers": 111596,
+      "followers": 111587,
       "posts_7d": 2,
       "avg_likes": 232,
       "avg_comments": 2,
@@ -6888,7 +6888,7 @@
           "permalink": "https://www.instagram.com/p/DgfLo93IITR/"
         }
       ],
-      "view_median": 85228,
+      "view_median": 85382,
       "reels_used": 20,
       "top_reels": [
         {
@@ -6897,7 +6897,7 @@
           "permalink": "https://www.instagram.com/reel/DgO9FfvpmDS/"
         },
         {
-          "views": 203500,
+          "views": 203501,
           "date": "2026-11-17",
           "permalink": "https://www.instagram.com/reel/Df1SpG0Jz8u/"
         },
@@ -6907,12 +6907,12 @@
           "permalink": "https://www.instagram.com/reel/DgKWO2YpMOs/"
         },
         {
-          "views": 121226,
+          "views": 121297,
           "date": "2026-11-11",
           "permalink": "https://www.instagram.com/reel/DfloefIp8aY/"
         },
         {
-          "views": 105667,
+          "views": 105669,
           "date": "2026-11-07",
           "permalink": "https://www.instagram.com/reel/DfZ4UVOv9jg/"
         }
@@ -7177,7 +7177,7 @@
     },
     {
       "username": "smile_king_s2",
-      "followers": 83793,
+      "followers": 83792,
       "posts_7d": 20,
       "avg_likes": 128,
       "avg_comments": 11,
@@ -7306,31 +7306,31 @@
           "permalink": "https://www.instagram.com/p/Dgd4xOLkmnz/"
         }
       ],
-      "view_median": 38783,
-      "reels_used": 12,
+      "view_median": 36905,
+      "reels_used": 13,
       "top_reels": [
         {
-          "views": 55716,
+          "views": 55718,
           "date": "2026-10-09",
           "permalink": "https://www.instagram.com/reel/DeRVW7Yxh_R/"
         },
         {
-          "views": 45281,
+          "views": 45292,
           "date": "2026-11-07",
           "permalink": "https://www.instagram.com/reel/Dfbr9fHIL36/"
         },
         {
-          "views": 44331,
+          "views": 44397,
           "date": "2026-11-20",
           "permalink": "https://www.instagram.com/reel/Df9hd1NIniV/"
         },
         {
-          "views": 42169,
+          "views": 42171,
           "date": "2026-10-18",
           "permalink": "https://www.instagram.com/reel/DeorFAvI0mZ/"
         },
         {
-          "views": 41699,
+          "views": 41724,
           "date": "2026-11-19",
           "permalink": "https://www.instagram.com/reel/Df6kBmVIZ5-/"
         }
@@ -7339,7 +7339,7 @@
     },
     {
       "username": "pink_fun_diary",
-      "followers": 111314,
+      "followers": 111303,
       "posts_7d": 3,
       "avg_likes": 161,
       "avg_comments": 2,
@@ -7366,11 +7366,11 @@
           "permalink": "https://www.instagram.com/p/DgfBk1YEnXx/"
         }
       ],
-      "view_median": 83088,
+      "view_median": 84587,
       "reels_used": 20,
       "top_reels": [
         {
-          "views": 749613,
+          "views": 749614,
           "date": "2026-11-10",
           "permalink": "https://www.instagram.com/reel/Dfj4AQRvd1v/"
         },
@@ -7380,19 +7380,19 @@
           "permalink": "https://www.instagram.com/reel/Df__wyQP6Yt/"
         },
         {
-          "views": 108356,
+          "views": 108358,
           "date": "2026-10-28",
           "permalink": "https://www.instagram.com/reel/DfBpDM5PyVT/"
         },
         {
-          "views": 93942,
+          "views": 93943,
           "date": "2026-11-26",
           "permalink": "https://www.instagram.com/reel/DgM4m2wB1z1/"
         },
         {
-          "views": 87210,
-          "date": "2026-10-27",
-          "permalink": "https://www.instagram.com/reel/De-cYk9ShmU/"
+          "views": 88063,
+          "date": "2026-11-30",
+          "permalink": "https://www.instagram.com/reel/DgWwzwgSlA3/"
         }
       ],
       "error": null
@@ -7427,7 +7427,7 @@
     },
     {
       "username": "some2lve",
-      "followers": 162926,
+      "followers": 162925,
       "posts_7d": 36,
       "avg_likes": 191,
       "avg_comments": 15,
@@ -7652,31 +7652,31 @@
           "permalink": "https://www.instagram.com/p/Dgdx5gvEuck/"
         }
       ],
-      "view_median": 42326,
+      "view_median": 42397,
       "reels_used": 20,
       "top_reels": [
         {
-          "views": 271115,
+          "views": 271123,
           "date": "2026-11-12",
           "permalink": "https://www.instagram.com/reel/DfoxaOIKXrv/"
         },
         {
-          "views": 109842,
+          "views": 109942,
           "date": "2026-11-05",
           "permalink": "https://www.instagram.com/reel/DfWogM8Ks2W/"
         },
         {
-          "views": 87408,
+          "views": 87775,
           "date": "2026-11-19",
           "permalink": "https://www.instagram.com/reel/Df6sjreKqK9/"
         },
         {
-          "views": 77420,
+          "views": 77428,
           "date": "2026-11-12",
           "permalink": "https://www.instagram.com/reel/Dfoq69EKJ_6/"
         },
         {
-          "views": 58551,
+          "views": 58562,
           "date": "2026-11-05",
           "permalink": "https://www.instagram.com/reel/DfW3GPAKiPg/"
         }
@@ -8320,12 +8320,12 @@
       "reels_used": 8,
       "top_reels": [
         {
-          "views": 86807,
+          "views": 87015,
           "date": "2026-11-25",
           "permalink": "https://www.instagram.com/reel/DgKWhgxx5JG/"
         },
         {
-          "views": 38992,
+          "views": 39021,
           "date": "2026-11-20",
           "permalink": "https://www.instagram.com/reel/Df9g-ISv5Sy/"
         },
@@ -8349,7 +8349,7 @@
     },
     {
       "username": "smile_life_s2",
-      "followers": 82481,
+      "followers": 82480,
       "posts_7d": 20,
       "avg_likes": 45,
       "avg_comments": 4,
@@ -8478,16 +8478,16 @@
           "permalink": "https://www.instagram.com/p/Dgd3P6UkqmP/"
         }
       ],
-      "view_median": 33661,
-      "reels_used": 18,
+      "view_median": 33917,
+      "reels_used": 19,
       "top_reels": [
         {
-          "views": 48618,
+          "views": 48620,
           "date": "2026-11-12",
           "permalink": "https://www.instagram.com/reel/Dfoqvs7JO2u/"
         },
         {
-          "views": 47699,
+          "views": 47718,
           "date": "2026-11-12",
           "permalink": "https://www.instagram.com/reel/Dfo_zJJpLKe/"
         },
@@ -8497,7 +8497,7 @@
           "permalink": "https://www.instagram.com/reel/Des6j57pFUv/"
         },
         {
-          "views": 41872,
+          "views": 41874,
           "date": "2026-10-03",
           "permalink": "https://www.instagram.com/reel/DeBCPebpLLe/"
         },
@@ -8682,33 +8682,33 @@
           "permalink": "https://www.instagram.com/p/Dgd10sykojh/"
         }
       ],
-      "view_median": 21271,
+      "view_median": 19552,
       "reels_used": 20,
       "top_reels": [
         {
-          "views": 348378,
+          "views": 348616,
           "date": "2026-11-26",
           "permalink": "https://www.instagram.com/reel/DgMaV_XzgHN/"
         },
         {
-          "views": 32294,
+          "views": 32295,
           "date": "2026-11-07",
           "permalink": "https://www.instagram.com/reel/DfcR_6oys_R/"
         },
         {
-          "views": 32207,
+          "views": 32222,
           "date": "2026-11-22",
           "permalink": "https://www.instagram.com/reel/DgBojgmyYi4/"
         },
         {
-          "views": 31735,
-          "date": "2026-11-02",
-          "permalink": "https://www.instagram.com/reel/DfOZDDsS0-Q/"
+          "views": 31156,
+          "date": "2026-11-09",
+          "permalink": "https://www.instagram.com/reel/DfgwvcpSKTp/"
         },
         {
-          "views": 31223,
-          "date": "2026-11-02",
-          "permalink": "https://www.instagram.com/reel/DfOlqF0zAZ8/"
+          "views": 26164,
+          "date": "2026-11-28",
+          "permalink": "https://www.instagram.com/reel/DgR0xIsyujc/"
         }
       ],
       "error": null
@@ -8746,7 +8746,7 @@
     },
     {
       "username": "enjoy_hit11",
-      "followers": 16278,
+      "followers": 16282,
       "posts_7d": 0,
       "avg_likes": 0,
       "avg_comments": 0,
@@ -8754,11 +8754,11 @@
       "eng_rate": 0.0,
       "trend_pct": null,
       "posts": [],
-      "view_median": 4530,
-      "reels_used": 16,
+      "view_median": 5036,
+      "reels_used": 15,
       "top_reels": [
         {
-          "views": 22381,
+          "views": 22383,
           "date": "2026-10-02",
           "permalink": "https://www.instagram.com/reel/Dd-uo0PRfZi/"
         },
@@ -8768,17 +8768,17 @@
           "permalink": "https://www.instagram.com/reel/DdEGJ4MBuI-/"
         },
         {
-          "views": 14546,
+          "views": 14548,
           "date": "2026-09-22",
           "permalink": "https://www.instagram.com/reel/DdlyH3fRIjj/"
         },
         {
-          "views": 11598,
+          "views": 11599,
           "date": "2026-09-30",
           "permalink": "https://www.instagram.com/reel/Dd5M_gqRf7a/"
         },
         {
-          "views": 10779,
+          "views": 10781,
           "date": "2026-10-08",
           "permalink": "https://www.instagram.com/reel/DeO-6feRf-S/"
         }
@@ -8787,7 +8787,7 @@
     },
     {
       "username": "ppo_news",
-      "followers": 34078,
+      "followers": 34115,
       "posts_7d": 0,
       "avg_likes": 0,
       "avg_comments": 0,
@@ -8795,31 +8795,31 @@
       "eng_rate": 0.0,
       "trend_pct": null,
       "posts": [],
-      "view_median": 8787,
+      "view_median": 8788,
       "reels_used": 5,
       "top_reels": [
         {
-          "views": 52762,
+          "views": 52767,
           "date": "2026-11-09",
           "permalink": "https://www.instagram.com/reel/DfhAStBhIjj/"
         },
         {
-          "views": 14887,
+          "views": 15002,
           "date": "2026-11-20",
           "permalink": "https://www.instagram.com/reel/Df9poH3Bi0_/"
         },
         {
-          "views": 8787,
+          "views": 8788,
           "date": "2026-11-11",
           "permalink": "https://www.instagram.com/reel/DfmTbZdO1sB/"
         },
         {
-          "views": 8603,
+          "views": 8681,
           "date": "2026-11-09",
           "permalink": "https://www.instagram.com/reel/DfhDu_WBEiU/"
         },
         {
-          "views": 6421,
+          "views": 6496,
           "date": "2026-11-22",
           "permalink": "https://www.instagram.com/reel/DgCbLovBVAD/"
         }
@@ -8828,7 +8828,7 @@
     },
     {
       "username": "moonmoon.actor",
-      "followers": 12666,
+      "followers": 12667,
       "posts_7d": 0,
       "avg_likes": 0,
       "avg_comments": 0,
@@ -8836,16 +8836,16 @@
       "eng_rate": 0.0,
       "trend_pct": null,
       "posts": [],
-      "view_median": 3242,
+      "view_median": 3252,
       "reels_used": 4,
       "top_reels": [
         {
-          "views": 17033,
+          "views": 17066,
           "date": "2026-11-20",
           "permalink": "https://www.instagram.com/reel/Df9mNw_hAc3/"
         },
         {
-          "views": 3951,
+          "views": 3972,
           "date": "2026-11-20",
           "permalink": "https://www.instagram.com/reel/Df9MuA6P1rS/"
         },
@@ -8855,7 +8855,7 @@
           "permalink": "https://www.instagram.com/reel/DfHoW1fBLZi/"
         },
         {
-          "views": 1314,
+          "views": 1315,
           "date": "2026-11-09",
           "permalink": "https://www.instagram.com/reel/Dfg5dj8BRCQ/"
         }
@@ -8864,7 +8864,7 @@
     },
     {
       "username": "smile_puppy_s2",
-      "followers": 57820,
+      "followers": 57813,
       "posts_7d": 0,
       "avg_likes": 0,
       "avg_comments": 0,
@@ -8872,26 +8872,26 @@
       "eng_rate": 0.0,
       "trend_pct": null,
       "posts": [],
-      "view_median": 38788,
+      "view_median": 38815,
       "reels_used": 20,
       "top_reels": [
         {
-          "views": 957007,
+          "views": 957009,
           "date": "2026-08-19",
           "permalink": "https://www.instagram.com/reel/DcOW9ttxMDb/"
         },
         {
-          "views": 277483,
+          "views": 277491,
           "date": "2026-09-08",
           "permalink": "https://www.instagram.com/reel/DdAk7ZRTQh0/"
         },
         {
-          "views": 85740,
+          "views": 85741,
           "date": "2026-08-19",
           "permalink": "https://www.instagram.com/reel/DcNtAW9xov_/"
         },
         {
-          "views": 68473,
+          "views": 68474,
           "date": "2026-09-04",
           "permalink": "https://www.instagram.com/reel/Dc3NTEYTlpf/"
         },
@@ -8905,7 +8905,7 @@
     },
     {
       "username": "moduhappy",
-      "followers": 70694,
+      "followers": 70682,
       "posts_7d": 0,
       "avg_likes": 0,
       "avg_comments": 0,
@@ -8913,31 +8913,31 @@
       "eng_rate": 0.0,
       "trend_pct": null,
       "posts": [],
-      "view_median": 53968,
+      "view_median": 52980,
       "reels_used": 20,
       "top_reels": [
         {
-          "views": 96521,
+          "views": 97463,
           "date": "2026-12-01",
           "permalink": "https://www.instagram.com/reel/DgZ0vTSoJOH/"
         },
         {
-          "views": 91388,
+          "views": 91543,
           "date": "2026-11-28",
           "permalink": "https://www.instagram.com/reel/DgR5QjAodlr/"
         },
         {
-          "views": 72550,
+          "views": 72733,
           "date": "2026-11-26",
           "permalink": "https://www.instagram.com/reel/DgNFskRIHGR/"
         },
         {
-          "views": 72367,
+          "views": 72523,
           "date": "2026-11-25",
           "permalink": "https://www.instagram.com/reel/DgJtxBpIZdx/"
         },
         {
-          "views": 71008,
+          "views": 71240,
           "date": "2026-11-26",
           "permalink": "https://www.instagram.com/reel/DgMatJyI9ne/"
         }
@@ -8946,7 +8946,7 @@
     },
     {
       "username": "orange__funny",
-      "followers": 17914,
+      "followers": 17890,
       "posts_7d": 0,
       "avg_likes": 0,
       "avg_comments": 0,
@@ -8954,7 +8954,7 @@
       "eng_rate": 0.0,
       "trend_pct": null,
       "posts": [],
-      "view_median": 31610,
+      "view_median": 31611,
       "reels_used": 20,
       "top_reels": [
         {
@@ -8968,12 +8968,12 @@
           "permalink": "https://www.instagram.com/reel/DfhSjMVqTF2/"
         },
         {
-          "views": 43724,
+          "views": 43733,
           "date": "2026-11-04",
           "permalink": "https://www.instagram.com/reel/DfT_Z60Kg3L/"
         },
         {
-          "views": 40040,
+          "views": 40098,
           "date": "2026-11-11",
           "permalink": "https://www.instagram.com/reel/DflpmeAKzgu/"
         },
@@ -8987,7 +8987,7 @@
     },
     {
       "username": "ssapsori__yonggari",
-      "followers": 52297,
+      "followers": 52282,
       "posts_7d": 0,
       "avg_likes": 0,
       "avg_comments": 0,
@@ -8995,23 +8995,23 @@
       "eng_rate": 0.0,
       "trend_pct": null,
       "posts": [],
-      "view_median": 19494,
+      "view_median": 19554,
       "reels_used": 20,
       "top_reels": [
         {
-          "views": 49264,
-          "date": "2026-11-09",
-          "permalink": "https://www.instagram.com/reel/Dff40ceArpw/"
-        },
-        {
-          "views": 39062,
+          "views": 39131,
           "date": "2026-11-26",
           "permalink": "https://www.instagram.com/reel/DgMmWVUyhYd/"
         },
         {
-          "views": 38195,
+          "views": 38209,
           "date": "2026-11-20",
           "permalink": "https://www.instagram.com/reel/Df8_H1WyWbk/"
+        },
+        {
+          "views": 36122,
+          "date": "2026-12-02",
+          "permalink": "https://www.instagram.com/reel/DgbfRcxy8Q_/"
         },
         {
           "views": 30099,
@@ -9019,7 +9019,7 @@
           "permalink": "https://www.instagram.com/reel/Df3RuPZS7BQ/"
         },
         {
-          "views": 27881,
+          "views": 27932,
           "date": "2026-11-26",
           "permalink": "https://www.instagram.com/reel/DgL9CAZyz0f/"
         }
@@ -9028,7 +9028,7 @@
     },
     {
       "username": "grape__paper",
-      "followers": 33542,
+      "followers": 33540,
       "posts_7d": 0,
       "avg_likes": 0,
       "avg_comments": 0,
@@ -9039,6 +9039,11 @@
       "view_median": 29970,
       "reels_used": 20,
       "top_reels": [
+        {
+          "views": 64120,
+          "date": "2026-12-02",
+          "permalink": "https://www.instagram.com/reel/DgcYEDsxfyN/"
+        },
         {
           "views": 45212,
           "date": "2026-11-24",
@@ -9058,18 +9063,13 @@
           "views": 38360,
           "date": "2026-10-29",
           "permalink": "https://www.instagram.com/reel/DfEWBHexcFw/"
-        },
-        {
-          "views": 36916,
-          "date": "2026-10-22",
-          "permalink": "https://www.instagram.com/reel/Deyz7LmPePZ/"
         }
       ],
       "error": null
     },
     {
       "username": "humor_nyang",
-      "followers": 44280,
+      "followers": 44286,
       "posts_7d": 0,
       "avg_likes": 0,
       "avg_comments": 0,
@@ -9077,40 +9077,40 @@
       "eng_rate": 0.0,
       "trend_pct": null,
       "posts": [],
-      "view_median": 26540,
+      "view_median": 28769,
       "reels_used": 20,
       "top_reels": [
         {
-          "views": 75008,
+          "views": 75009,
           "date": "2026-06-18",
           "permalink": "https://www.instagram.com/reel/DZuD3K4NZpg/"
         },
         {
-          "views": 60647,
+          "views": 60648,
           "date": "2026-07-06",
           "permalink": "https://www.instagram.com/reel/Dab3l7yBKZF/"
         },
         {
-          "views": 45522,
+          "views": 45568,
           "date": "2026-11-20",
           "permalink": "https://www.instagram.com/reel/Df9iQ83t30U/"
         },
         {
-          "views": 40973,
-          "date": "2026-07-11",
-          "permalink": "https://www.instagram.com/reel/DapX2x6y3mE/"
+          "views": 42502,
+          "date": "2026-12-02",
+          "permalink": "https://www.instagram.com/reel/DgcRZm5t5dI/"
         },
         {
-          "views": 39015,
-          "date": "2026-09-05",
-          "permalink": "https://www.instagram.com/reel/Dc5yZG0zxXP/"
+          "views": 40974,
+          "date": "2026-07-11",
+          "permalink": "https://www.instagram.com/reel/DapX2x6y3mE/"
         }
       ],
       "error": null
     },
     {
       "username": "hana.tving",
-      "followers": 32404,
+      "followers": 32387,
       "posts_7d": 0,
       "avg_likes": 0,
       "avg_comments": 0,
@@ -9118,11 +9118,11 @@
       "eng_rate": 0.0,
       "trend_pct": null,
       "posts": [],
-      "view_median": 29947,
+      "view_median": 29955,
       "reels_used": 20,
       "top_reels": [
         {
-          "views": 42588,
+          "views": 42592,
           "date": "2026-11-20",
           "permalink": "https://www.instagram.com/reel/Df9RX0opUwE/"
         },
@@ -9142,7 +9142,7 @@
           "permalink": "https://www.instagram.com/reel/DfG1wTCTqAd/"
         },
         {
-          "views": 34304,
+          "views": 34316,
           "date": "2026-11-27",
           "permalink": "https://www.instagram.com/reel/DgO-Fwhph3z/"
         }
@@ -9151,7 +9151,7 @@
     },
     {
       "username": "dding_box",
-      "followers": 187765,
+      "followers": 187067,
       "posts_7d": 0,
       "avg_likes": 0,
       "avg_comments": 0,
@@ -9159,40 +9159,40 @@
       "eng_rate": 0.0,
       "trend_pct": null,
       "posts": [],
-      "view_median": 131336,
+      "view_median": 134380,
       "reels_used": 20,
       "top_reels": [
         {
-          "views": 295025,
+          "views": 295070,
           "date": "2026-11-12",
           "permalink": "https://www.instagram.com/reel/Dfoyd29Mwek/"
         },
         {
-          "views": 149457,
+          "views": 165279,
+          "date": "2026-12-02",
+          "permalink": "https://www.instagram.com/reel/DgbRnlAM2MM/"
+        },
+        {
+          "views": 149458,
           "date": "2026-11-05",
           "permalink": "https://www.instagram.com/reel/DfV3Q46BSUr/"
         },
         {
-          "views": 149059,
+          "views": 149066,
           "date": "2026-11-24",
           "permalink": "https://www.instagram.com/reel/DgGpBnpvmYc/"
         },
         {
-          "views": 142819,
+          "views": 143047,
           "date": "2026-11-28",
           "permalink": "https://www.instagram.com/reel/DgR40y0siqV/"
-        },
-        {
-          "views": 138872,
-          "date": "2026-11-04",
-          "permalink": "https://www.instagram.com/reel/DfT-_V_Pudk/"
         }
       ],
       "error": null
     },
     {
       "username": "luna.djing",
-      "followers": 193727,
+      "followers": 193675,
       "posts_7d": 0,
       "avg_likes": 0,
       "avg_comments": 0,
@@ -9200,18 +9200,23 @@
       "eng_rate": 0.0,
       "trend_pct": null,
       "posts": [],
-      "view_median": 127358,
+      "view_median": 132876,
       "reels_used": 20,
       "top_reels": [
         {
-          "views": 316473,
+          "views": 316534,
           "date": "2026-11-25",
           "permalink": "https://www.instagram.com/reel/DgKF4OshbUj/"
         },
         {
-          "views": 166229,
+          "views": 166342,
           "date": "2026-11-20",
           "permalink": "https://www.instagram.com/reel/Df9LbTOhAa2/"
+        },
+        {
+          "views": 148875,
+          "date": "2026-12-01",
+          "permalink": "https://www.instagram.com/reel/DgZvAKFBDZa/"
         },
         {
           "views": 146840,
@@ -9219,21 +9224,16 @@
           "permalink": "https://www.instagram.com/reel/Df3zmcABNXP/"
         },
         {
-          "views": 146181,
+          "views": 146293,
           "date": "2026-11-24",
           "permalink": "https://www.instagram.com/reel/DgHyjWdhvyE/"
-        },
-        {
-          "views": 143960,
-          "date": "2026-11-27",
-          "permalink": "https://www.instagram.com/reel/DgPduDFBUgs/"
         }
       ],
       "error": null
     },
     {
       "username": "smile_miso_s2",
-      "followers": 60480,
+      "followers": 60469,
       "posts_7d": 0,
       "avg_likes": 0,
       "avg_comments": 0,
@@ -9241,21 +9241,26 @@
       "eng_rate": 0.0,
       "trend_pct": null,
       "posts": [],
-      "view_median": 24105,
-      "reels_used": 7,
+      "view_median": 26664,
+      "reels_used": 8,
       "top_reels": [
         {
-          "views": 38663,
+          "views": 43579,
+          "date": "2026-12-02",
+          "permalink": "https://www.instagram.com/reel/DgbN3a6BD-s/"
+        },
+        {
+          "views": 38664,
           "date": "2026-10-29",
           "permalink": "https://www.instagram.com/reel/DfEulZLBqu8/"
         },
         {
-          "views": 31343,
+          "views": 31369,
           "date": "2026-11-24",
           "permalink": "https://www.instagram.com/reel/DgGs31GBknm/"
         },
         {
-          "views": 29209,
+          "views": 29224,
           "date": "2026-11-20",
           "permalink": "https://www.instagram.com/reel/Df9ffVlB-wA/"
         },
@@ -9263,18 +9268,13 @@
           "views": 24105,
           "date": "2026-09-11",
           "permalink": "https://www.instagram.com/reel/DdJkLhWhGCG/"
-        },
-        {
-          "views": 23895,
-          "date": "2026-11-25",
-          "permalink": "https://www.instagram.com/reel/DgKWuzXBsQz/"
         }
       ],
       "error": null
     },
     {
       "username": "video.1989__",
-      "followers": 29968,
+      "followers": 29677,
       "posts_7d": 0,
       "avg_likes": 0,
       "avg_comments": 0,
@@ -9282,16 +9282,21 @@
       "eng_rate": 0.0,
       "trend_pct": null,
       "posts": [],
-      "view_median": 30170,
+      "view_median": 30173,
       "reels_used": 20,
       "top_reels": [
         {
-          "views": 228251,
+          "views": 228253,
           "date": "2026-11-12",
           "permalink": "https://www.instagram.com/reel/DfoyyLpKJx4/"
         },
         {
-          "views": 44173,
+          "views": 52013,
+          "date": "2026-12-02",
+          "permalink": "https://www.instagram.com/reel/DgbTqaFK0yl/"
+        },
+        {
+          "views": 44179,
           "date": "2026-11-05",
           "permalink": "https://www.instagram.com/reel/DfV3w0GK3Be/"
         },
@@ -9301,21 +9306,16 @@
           "permalink": "https://www.instagram.com/reel/DfRElAMqJJ_/"
         },
         {
-          "views": 38534,
+          "views": 38535,
           "date": "2026-11-14",
           "permalink": "https://www.instagram.com/reel/Dfr9kk1K3d_/"
-        },
-        {
-          "views": 35811,
-          "date": "2026-11-04",
-          "permalink": "https://www.instagram.com/reel/DfTTpQjqgnu/"
         }
       ],
       "error": null
     },
     {
       "username": "smile_ggobuk_s2",
-      "followers": 78398,
+      "followers": 78388,
       "posts_7d": 0,
       "avg_likes": 0,
       "avg_comments": 0,
@@ -9323,7 +9323,7 @@
       "eng_rate": 0.0,
       "trend_pct": null,
       "posts": [],
-      "view_median": 33082,
+      "view_median": 33126,
       "reels_used": 20,
       "top_reels": [
         {
@@ -9337,12 +9337,12 @@
           "permalink": "https://www.instagram.com/reel/DcNsTQXBLoM/"
         },
         {
-          "views": 42132,
+          "views": 42133,
           "date": "2026-11-05",
           "permalink": "https://www.instagram.com/reel/DfVyMS1hgDo/"
         },
         {
-          "views": 37389,
+          "views": 37440,
           "date": "2026-11-20",
           "permalink": "https://www.instagram.com/reel/Df9hI_Qyfld/"
         },
@@ -9356,7 +9356,7 @@
     },
     {
       "username": "smile_haha_s2",
-      "followers": 86166,
+      "followers": 86145,
       "posts_7d": 0,
       "avg_likes": 0,
       "avg_comments": 0,
@@ -9364,31 +9364,31 @@
       "eng_rate": 0.0,
       "trend_pct": null,
       "posts": [],
-      "view_median": 40443,
+      "view_median": 40448,
       "reels_used": 17,
       "top_reels": [
         {
-          "views": 52012,
+          "views": 52036,
           "date": "2026-11-24",
           "permalink": "https://www.instagram.com/reel/DgHdY4YBHQd/"
         },
         {
-          "views": 45127,
-          "date": "2026-10-29",
-          "permalink": "https://www.instagram.com/reel/DfEvh8eBM8x/"
-        },
-        {
-          "views": 44631,
-          "date": "2026-11-20",
-          "permalink": "https://www.instagram.com/reel/Df9i2C_BMAl/"
-        },
-        {
-          "views": 44529,
+          "views": 45365,
           "date": "2026-12-01",
           "permalink": "https://www.instagram.com/reel/DgZsn1jhWm-/"
         },
         {
-          "views": 43850,
+          "views": 45136,
+          "date": "2026-10-29",
+          "permalink": "https://www.instagram.com/reel/DfEvh8eBM8x/"
+        },
+        {
+          "views": 44664,
+          "date": "2026-11-20",
+          "permalink": "https://www.instagram.com/reel/Df9i2C_BMAl/"
+        },
+        {
+          "views": 43852,
           "date": "2026-10-18",
           "permalink": "https://www.instagram.com/reel/DeosvMuvt5e/"
         }
@@ -10593,7 +10593,8 @@
       {
         "date": "2026-12-04",
         "eng_rate": 0.25,
-        "avg_engagement": 178
+        "avg_engagement": 178,
+        "view_median": 29876
       }
     ],
     "humor_ssul": [
@@ -10915,7 +10916,8 @@
       {
         "date": "2026-12-04",
         "eng_rate": 0.26,
-        "avg_engagement": 235
+        "avg_engagement": 235,
+        "view_median": 32454
       }
     ],
     "mukja_fun": [
@@ -11444,7 +11446,8 @@
       {
         "date": "2026-12-04",
         "eng_rate": 0.34,
-        "avg_engagement": 240
+        "avg_engagement": 240,
+        "view_median": 31498
       }
     ],
     "yes__jam_": [
@@ -12240,7 +12243,8 @@
       {
         "date": "2026-12-04",
         "eng_rate": 0.3,
-        "avg_engagement": 305
+        "avg_engagement": 305,
+        "view_median": 87442
       }
     ],
     "kutbba101": [
@@ -13036,7 +13040,8 @@
       {
         "date": "2026-12-04",
         "eng_rate": 0.39,
-        "avg_engagement": 189
+        "avg_engagement": 189,
+        "view_median": 56310
       }
     ],
     "hachuping_humor": [
@@ -13200,7 +13205,8 @@
       {
         "date": "2026-12-04",
         "eng_rate": 0.34,
-        "avg_engagement": 160
+        "avg_engagement": 160,
+        "view_median": 53024
       }
     ],
     "zzalqueen": [
@@ -13522,7 +13528,8 @@
       {
         "date": "2026-12-04",
         "eng_rate": 0.39,
-        "avg_engagement": 216
+        "avg_engagement": 216,
+        "view_median": 48840
       }
     ],
     "some2lve": [
@@ -13686,7 +13693,8 @@
       {
         "date": "2026-12-04",
         "eng_rate": 0.13,
-        "avg_engagement": 206
+        "avg_engagement": 206,
+        "view_median": 42397
       }
     ],
     "one_day_humor_diary": [
@@ -14324,7 +14332,8 @@
       {
         "date": "2026-12-04",
         "eng_rate": 0.21,
-        "avg_engagement": 144
+        "avg_engagement": 144,
+        "view_median": 67199
       }
     ],
     "smile_king_s2": [
@@ -14488,7 +14497,8 @@
       {
         "date": "2026-12-04",
         "eng_rate": 0.17,
-        "avg_engagement": 139
+        "avg_engagement": 139,
+        "view_median": 36905
       }
     ],
     "laugh.34": [
@@ -14650,7 +14660,8 @@
       {
         "date": "2026-12-04",
         "eng_rate": 0.05,
-        "avg_engagement": 75
+        "avg_engagement": 75,
+        "view_median": 19552
       }
     ],
     "nato.iove": [
@@ -15130,7 +15141,8 @@
       {
         "date": "2026-12-04",
         "eng_rate": 0.34,
-        "avg_engagement": 247
+        "avg_engagement": 247,
+        "view_median": 68363
       }
     ],
     "flower_pyeong": [
@@ -15452,7 +15464,8 @@
       {
         "date": "2026-12-04",
         "eng_rate": 0.4,
-        "avg_engagement": 282
+        "avg_engagement": 282,
+        "view_median": 66146
       }
     ],
     "two_pyeong": [
@@ -15774,7 +15787,8 @@
       {
         "date": "2026-12-04",
         "eng_rate": 0.23,
-        "avg_engagement": 259
+        "avg_engagement": 259,
+        "view_median": 80695
       }
     ],
     "humorphim": [
@@ -16570,7 +16584,8 @@
       {
         "date": "2026-12-04",
         "eng_rate": 0.34,
-        "avg_engagement": 373
+        "avg_engagement": 373,
+        "view_median": 84810
       }
     ],
     "happyhappy_pick": [
@@ -17208,7 +17223,8 @@
       {
         "date": "2026-12-04",
         "eng_rate": 0.3,
-        "avg_engagement": 315
+        "avg_engagement": 315,
+        "view_median": 83586
       }
     ],
     "lime.now": [
@@ -17530,7 +17546,8 @@
       {
         "date": "2026-12-04",
         "eng_rate": 0.89,
-        "avg_engagement": 904
+        "avg_engagement": 904,
+        "view_median": 38836
       }
     ],
     "chachaping_zzal": [
@@ -17689,7 +17706,8 @@
       {
         "date": "2026-12-04",
         "eng_rate": 0.21,
-        "avg_engagement": 234
+        "avg_engagement": 234,
+        "view_median": 85382
       }
     ],
     "hana.humor": [
@@ -17848,7 +17866,8 @@
       {
         "date": "2026-12-04",
         "eng_rate": 0.44,
-        "avg_engagement": 443
+        "avg_engagement": 443,
+        "view_median": 88742
       }
     ],
     "nato.tving": [
@@ -18007,7 +18026,8 @@
       {
         "date": "2026-12-04",
         "eng_rate": 0.31,
-        "avg_engagement": 327
+        "avg_engagement": 327,
+        "view_median": 89670
       }
     ],
     "pink_fun_diary": [
@@ -18166,7 +18186,8 @@
       {
         "date": "2026-12-04",
         "eng_rate": 0.15,
-        "avg_engagement": 163
+        "avg_engagement": 163,
+        "view_median": 84587
       }
     ],
     "smile_life_s2": [
@@ -18325,7 +18346,8 @@
       {
         "date": "2026-12-04",
         "eng_rate": 0.06,
-        "avg_engagement": 50
+        "avg_engagement": 50,
+        "view_median": 33917
       }
     ],
     "smile_today_s2": [
@@ -18484,7 +18506,8 @@
       {
         "date": "2026-12-04",
         "eng_rate": 0.07,
-        "avg_engagement": 51
+        "avg_engagement": 51,
+        "view_median": 38118
       }
     ],
     "tree.zzal": [
@@ -18643,7 +18666,8 @@
       {
         "date": "2026-12-04",
         "eng_rate": 0.23,
-        "avg_engagement": 260
+        "avg_engagement": 260,
+        "view_median": 82594
       }
     ],
     "pangpang_one_": [
@@ -18802,7 +18826,8 @@
       {
         "date": "2026-12-04",
         "eng_rate": 0.27,
-        "avg_engagement": 178
+        "avg_engagement": 178,
+        "view_median": 22830
       }
     ],
     "nato.funny": [
@@ -19044,7 +19069,8 @@
       {
         "date": "2026-12-04",
         "eng_rate": 0.37,
-        "avg_engagement": 199
+        "avg_engagement": 199,
+        "view_median": 58424
       }
     ],
     "today_quest": [
@@ -19682,6 +19708,10 @@
       {
         "date": "2026-12-03",
         "view_median": 4530
+      },
+      {
+        "date": "2026-12-04",
+        "view_median": 5036
       }
     ],
     "ppo_news": [
@@ -19729,6 +19759,10 @@
       {
         "date": "2026-12-03",
         "view_median": 8787
+      },
+      {
+        "date": "2026-12-04",
+        "view_median": 8788
       }
     ],
     "moonmoon.actor": [
@@ -19776,6 +19810,10 @@
       {
         "date": "2026-12-03",
         "view_median": 3242
+      },
+      {
+        "date": "2026-12-04",
+        "view_median": 3252
       }
     ],
     "smile_puppy_s2": [
@@ -19823,6 +19861,10 @@
       {
         "date": "2026-12-03",
         "view_median": 38788
+      },
+      {
+        "date": "2026-12-04",
+        "view_median": 38815
       }
     ],
     "moduhappy": [
@@ -19870,6 +19912,10 @@
       {
         "date": "2026-12-03",
         "view_median": 53968
+      },
+      {
+        "date": "2026-12-04",
+        "view_median": 52980
       }
     ],
     "orange__funny": [
@@ -19917,6 +19963,10 @@
       {
         "date": "2026-12-03",
         "view_median": 31610
+      },
+      {
+        "date": "2026-12-04",
+        "view_median": 31611
       }
     ],
     "ssapsori__yonggari": [
@@ -19964,6 +20014,10 @@
       {
         "date": "2026-12-03",
         "view_median": 19494
+      },
+      {
+        "date": "2026-12-04",
+        "view_median": 19554
       }
     ],
     "grape__paper": [
@@ -20010,6 +20064,10 @@
       },
       {
         "date": "2026-12-03",
+        "view_median": 29970
+      },
+      {
+        "date": "2026-12-04",
         "view_median": 29970
       }
     ],
@@ -20058,6 +20116,10 @@
       {
         "date": "2026-12-03",
         "view_median": 26540
+      },
+      {
+        "date": "2026-12-04",
+        "view_median": 28769
       }
     ],
     "hana.tving": [
@@ -20105,6 +20167,10 @@
       {
         "date": "2026-12-03",
         "view_median": 29947
+      },
+      {
+        "date": "2026-12-04",
+        "view_median": 29955
       }
     ],
     "dding_box": [
@@ -20152,6 +20218,10 @@
       {
         "date": "2026-12-03",
         "view_median": 131336
+      },
+      {
+        "date": "2026-12-04",
+        "view_median": 134380
       }
     ],
     "luna.djing": [
@@ -20199,6 +20269,10 @@
       {
         "date": "2026-12-03",
         "view_median": 127358
+      },
+      {
+        "date": "2026-12-04",
+        "view_median": 132876
       }
     ],
     "smile_miso_s2": [
@@ -20246,6 +20320,10 @@
       {
         "date": "2026-12-03",
         "view_median": 24105
+      },
+      {
+        "date": "2026-12-04",
+        "view_median": 26664
       }
     ],
     "video.1989__": [
@@ -20293,6 +20371,10 @@
       {
         "date": "2026-12-03",
         "view_median": 30170
+      },
+      {
+        "date": "2026-12-04",
+        "view_median": 30173
       }
     ],
     "smile_ggobuk_s2": [
@@ -20340,6 +20422,10 @@
       {
         "date": "2026-12-03",
         "view_median": 33082
+      },
+      {
+        "date": "2026-12-04",
+        "view_median": 33126
       }
     ],
     "smile_haha_s2": [
@@ -20387,6 +20473,10 @@
       {
         "date": "2026-12-03",
         "view_median": 40443
+      },
+      {
+        "date": "2026-12-04",
+        "view_median": 40448
       }
     ],
     "bibimbap__zip": [
