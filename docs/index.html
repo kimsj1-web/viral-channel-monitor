@@ -119,6 +119,7 @@ button.ghost{border:none;background:transparent;color:var(--muted);padding:2px 6
     <div class="bar">
       <button class="ghost" id="themeBtn" title="테마">◐</button>
       <button id="backupBtn" title="백업/복원">백업</button>
+      <button id="csvBtn" title="업체명·계정명·포맷·단가 CSV 다운로드" onclick="downloadAccountsCSV()">CSV</button>
       <label style="font-size:12px;color:var(--muted)">날짜</label>
       <input type="date" id="date">
       <button id="todayBtn">오늘</button>
@@ -415,6 +416,30 @@ function genTextBySojae(){
   return head+'\n'+groups.join('\n\n');
 }
 function companyOf(name){return COMPANY_OVERRIDE[name]||COMPANY_BY_ACCOUNT[name]||'(업체 미지정)';}
+/* 업체명·계정명·포맷·단가 깔끔 CSV 내려받기 — Supabase 최신값 기준 */
+async function downloadAccountsCSV(){
+  const FMT={image:'이미지',text:'텍스트',video:'영상',none:'미설정'};
+  try{
+    const [accRes,ovRes]=await Promise.all([
+      SB.from('store').select('v').eq('k','accounts').maybeSingle(),
+      SB.from('store').select('v').eq('k','company_overrides').maybeSingle()
+    ]);
+    const accts=(accRes.data&&accRes.data.v)||ACCOUNTS||[];
+    const ov=(ovRes.data&&ovRes.data.v)||COMPANY_OVERRIDE||{};
+    const comp=n=>ov[n]||COMPANY_BY_ACCOUNT[n]||'(업체 미지정)';
+    const rows=accts.map(a=>({company:comp(a.name),name:a.name,format:FMT[a.type]||a.type||'미설정',price:(a.price==null?'':a.price)}));
+    rows.sort((x,y)=>x.company.localeCompare(y.company,'ko')||x.name.localeCompare(y.name,'ko'));
+    const esc=s=>'"'+String(s==null?'':s).replace(/"/g,'""')+'"';
+    const head=['업체명','계정명','포맷','단가(만원)'];
+    const lines=[head.map(esc).join(',')].concat(rows.map(r=>[r.company,r.name,r.format,r.price].map(esc).join(',')));
+    const blob=new Blob(['﻿'+lines.join('\r\n')],{type:'text/csv;charset=utf-8'});
+    const d=new Date(),pad=n=>String(n).padStart(2,'0');
+    const fn=`계정단가_${d.getFullYear()}${pad(d.getMonth()+1)}${pad(d.getDate())}.csv`;
+    const url=URL.createObjectURL(blob);const el=document.createElement('a');el.href=url;el.download=fn;el.click();URL.revokeObjectURL(url);
+    const filled=rows.filter(r=>r.company!=='(업체 미지정)').length;
+    alert(`다운로드 완료\n총 ${rows.length}행 · 업체명 채워진 행 ${filled}개`);
+  }catch(e){alert('CSV 생성 실패: '+(e&&e.message?e.message:e));}
+}
 function genTextByCompany(){
   if(!PLAN) return '';
   var order=[],byco={};
