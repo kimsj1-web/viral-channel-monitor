@@ -119,7 +119,8 @@ button.ghost{border:none;background:transparent;color:var(--muted);padding:2px 6
     <div class="bar">
       <button class="ghost" id="themeBtn" title="테마">◐</button>
       <button id="backupBtn" title="백업/복원">백업</button>
-      <button id="csvBtn" title="업체명·계정명·포맷·단가 CSV 다운로드" onclick="downloadAccountsCSV()">CSV</button>
+      <button id="csvBtn" title="지금 활용중 계정 CSV 다운로드 (업체명·채널명·포맷·단가)" onclick="downloadAccountsCSV()">활성표</button>
+      <button id="xlsxBtn" title="업체별 단가표(2탭 엑셀) 다운로드" onclick="downloadVendorXlsx()">단가표</button>
       <label style="font-size:12px;color:var(--muted)">날짜</label>
       <input type="date" id="date">
       <button id="todayBtn">오늘</button>
@@ -202,6 +203,7 @@ button.ghost{border:none;background:transparent;color:var(--muted);padding:2px 6
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.0/dist/umd/supabase.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
 <script>
 "use strict";
 var DEFAULT_MATERIALS=6, SLOTS_PER=4;
@@ -416,6 +418,34 @@ function genTextBySojae(){
   return head+'\n'+groups.join('\n\n');
 }
 function companyOf(name){return COMPANY_OVERRIDE[name]||COMPANY_BY_ACCOUNT[name]||'(업체 미지정)';}
+/* 업체별 단가표 2탭 엑셀 (DB1 지금 활용중 + DB2 업체별 계정 전체) — Supabase 실시간 */
+async function downloadVendorXlsx(){
+  const FMT={image:"이미지",text:"텍스트",video:"영상",none:"미설정"};
+  try{
+    const [accR,ovR,catR]=await Promise.all([
+      SB.from("store").select("v").eq("k","accounts").maybeSingle(),
+      SB.from("store").select("v").eq("k","company_overrides").maybeSingle(),
+      SB.from("store").select("v").eq("k","catalog").maybeSingle()
+    ]);
+    const accts=(accR.data&&accR.data.v)||[];
+    const ov=(ovR.data&&ovR.data.v)||{};
+    const cat=(catR.data&&catR.data.v)||[];
+    const comp=n=>ov[n]||"(업체 미지정)";
+    const ko=(a,b)=>String(a).localeCompare(String(b),"ko");
+    const t1=[["업체명","채널명","포맷","단가(만원)"]];
+    accts.map(a=>[comp(a.name),a.name,FMT[a.type]||a.type||"",a.price==null?"":a.price])
+      .sort((x,y)=>ko(x[0],y[0])||ko(x[1],y[1])||ko(x[2],y[2])).forEach(r=>t1.push(r));
+    const t2=[["업체명","채널명","포맷","단가(만원)","상태"]];
+    cat.slice().sort((x,y)=>ko(x.company,y.company)||ko(x.channel,y.channel)||ko(x.format,y.format))
+      .forEach(r=>t2.push([r.company,r.channel,r.format||"",r.price==null?"":r.price,r.status||""]));
+    const wb=XLSX.utils.book_new();
+    XLSX.utils.book_append_sheet(wb,XLSX.utils.aoa_to_sheet(t1),"지금 활용중");
+    XLSX.utils.book_append_sheet(wb,XLSX.utils.aoa_to_sheet(t2),"업체별 계정 전체");
+    const d=new Date(),p=x=>String(x).padStart(2,"0");
+    XLSX.writeFile(wb,"업체별_단가표_"+d.getFullYear()+p(d.getMonth()+1)+p(d.getDate())+".xlsx");
+    toast("다운로드 완료 — 활용중 "+(t1.length-1)+"행 / 전체 "+(t2.length-1)+"행");
+  }catch(e){ alert("엑셀 생성 실패: "+(e&&e.message?e.message:e)); }
+}
 /* 업체명·계정명·포맷·단가 깔끔 CSV 내려받기 — Supabase 최신값 기준 */
 async function downloadAccountsCSV(){
   const FMT={image:'이미지',text:'텍스트',video:'영상',none:'미설정'};
