@@ -1,33 +1,34 @@
 name: Daily channel metrics
 
-# 시간대 분할 수집
-#  - 05:00 KST (= 20:00 UTC 전날) → 이미지·텍스트(참여/좋아요)  COLLECT_MODE=engage
-#  - 08:00 KST (= 23:00 UTC 전날) → 영상(조회수)              COLLECT_MODE=video
-#  겸용 계정은 두 런에 모두 포함되며, collect.py가 data.json을 merge 저장하므로
-#  5시 좋아요와 8시 조회수가 서로를 덮어쓰지 않음.
-on:
-  schedule:
-    - cron: '0 20 * * *'   # 05:00 KST — 참여(engage)
-    - cron: '0 23 * * *'   # 08:00 KST — 조회수(video)
-  workflow_dispatch:         # '수동 실행(Run workflow)' 버튼용
-    inputs:
-      mode:
-        description: '수집 모드 (engage=참여 / video=조회수 / all=전부)'
-        type: choice
-        options: [engage, video, all]
-        default: all
+# 수집은 외부 스케줄러(cron-job.org)가 정시에 repository_dispatch로 깨운다.
+# (GitHub 내부 cron은 수시간씩 밀려서 안 씀 — ad-archive 때와 동일한 방식)
+#   05:00 KST  mode=engage (좋아요/참여)
+#   08:00 KST  mode=video  (조회수)
+#   14:00 KST  mode=retry  (오전에 레이트리밋으로 실패/스킵된 계정만 재수집)
 
-permissions:
-  contents: write
-
-# 두 스케줄이 혹시 겹쳐도 하나씩만 돌게(push 충돌 방지)
 concurrency:
   group: daily-channel-metrics
   cancel-in-progress: false
 
+on:
+  # ── 주 트리거: 외부 스케줄러가 client_payload.mode 로 모드 지정해서 호출 ──
+  repository_dispatch:
+    types: [external-trigger]
+
+  # ── 수동 실행 (Run workflow 버튼) ──
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: '수집 모드 (engage=참여 / video=조회수 / all=전부 / retry=실패분만)'
+        type: choice
+        options: [engage, video, all, retry]
+        default: all
+
 jobs:
   collect:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
 
@@ -38,17 +39,18 @@ jobs:
       - name: Install deps
         run: pip install requests
 
-      # 어떤 트리거인지로 수집 모드 결정
+      # 트리거별로 모드 결정: 외부=client_payload.mode / 수동=inputs.mode / 그 외=all
       - name: Decide mode
         id: mode
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            echo "mode=${{ github.event.inputs.mode }}" >> "$GITHUB_OUTPUT"
-          elif [ "${{ github.event.schedule }}" = "0 20 * * *" ]; then
-            echo "mode=engage" >> "$GITHUB_OUTPUT"
+          if [ "${{ github.event_name }}" = "repository_dispatch" ]; then
+            M="${{ github.event.client_payload.mode }}"
+          elif [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            M="${{ github.event.inputs.mode }}"
           else
-            echo "mode=video" >> "$GITHUB_OUTPUT"
+            M="all"
           fi
+          echo "mode=${M:-all}" >> "$GITHUB_OUTPUT"
 
       - name: Collect metrics
         env:
