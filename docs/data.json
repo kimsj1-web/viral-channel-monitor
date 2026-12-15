@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T10:24:56.407242+00:00",
-  "updated_kst": "2026-12-14 19:29",
+  "updated_at": "2026-12-15T03:10:46.916158+00:00",
+  "updated_kst": "2026-12-15 12:11",
   "engage_updated_kst": "2026-12-14 18:02",
   "video_updated_kst": "2026-12-14 19:29",
   "lookback_days": 7,
@@ -9972,19 +9972,139 @@
     },
     {
       "username": "7friendsfm",
-      "error": "skipped (rate limited)"
+      "error": null,
+      "followers": 13570,
+      "view_median": 48122,
+      "reels_used": 20,
+      "top_reels": [
+        {
+          "views": 1343042,
+          "date": "2026-11-05",
+          "permalink": "https://www.instagram.com/reel/DfWyMDVhYvg/"
+        },
+        {
+          "views": 1012935,
+          "date": "2026-11-04",
+          "permalink": "https://www.instagram.com/reel/DfUJm1UB6RI/"
+        },
+        {
+          "views": 764875,
+          "date": "2026-11-04",
+          "permalink": "https://www.instagram.com/reel/DfUL9gxh5aF/"
+        },
+        {
+          "views": 553036,
+          "date": "2026-12-07",
+          "permalink": "https://www.instagram.com/reel/Dgo3qOKhdRx/"
+        },
+        {
+          "views": 324019,
+          "date": "2026-11-05",
+          "permalink": "https://www.instagram.com/reel/DfW8SKIyRUF/"
+        }
+      ]
     },
     {
       "username": "girlsnight.story",
-      "error": "skipped (rate limited)"
+      "error": null,
+      "followers": 10167,
+      "view_median": 137814,
+      "reels_used": 20,
+      "top_reels": [
+        {
+          "views": 1831552,
+          "date": "2026-11-11",
+          "permalink": "https://www.instagram.com/reel/DfmOeiStflP/"
+        },
+        {
+          "views": 1182008,
+          "date": "2026-11-30",
+          "permalink": "https://www.instagram.com/reel/DgXBilDNGqi/"
+        },
+        {
+          "views": 902012,
+          "date": "2026-11-23",
+          "permalink": "https://www.instagram.com/reel/DgFPAfvtTrH/"
+        },
+        {
+          "views": 867531,
+          "date": "2026-11-04",
+          "permalink": "https://www.instagram.com/reel/DfUPJqptujs/"
+        },
+        {
+          "views": 817217,
+          "date": "2026-11-02",
+          "permalink": "https://www.instagram.com/reel/DfO6sh8N33h/"
+        }
+      ]
     },
     {
       "username": "sundaymedia.kr",
-      "error": "skipped (rate limited)"
+      "error": null,
+      "followers": 3157,
+      "view_median": 31978,
+      "reels_used": 20,
+      "top_reels": [
+        {
+          "views": 1915707,
+          "date": "2026-11-18",
+          "permalink": "https://www.instagram.com/reel/Df4alRzNGeq/"
+        },
+        {
+          "views": 1574416,
+          "date": "2026-11-12",
+          "permalink": "https://www.instagram.com/reel/Dfo8W7dhzg2/"
+        },
+        {
+          "views": 731886,
+          "date": "2026-11-16",
+          "permalink": "https://www.instagram.com/reel/DfzPUV7hOWb/"
+        },
+        {
+          "views": 709576,
+          "date": "2026-12-03",
+          "permalink": "https://www.instagram.com/reel/Dge1cSZNUBq/"
+        },
+        {
+          "views": 609586,
+          "date": "2026-12-01",
+          "permalink": "https://www.instagram.com/reel/DgZoyQhsDbi/"
+        }
+      ]
     },
     {
       "username": "smile_papa_s2",
-      "error": "skipped (rate limited)"
+      "error": null,
+      "followers": 74646,
+      "view_median": 33224,
+      "reels_used": 14,
+      "top_reels": [
+        {
+          "views": 68105,
+          "date": "2026-12-11",
+          "permalink": "https://www.instagram.com/reel/Dgy_p8nJDio/"
+        },
+        {
+          "views": 65846,
+          "date": "2026-08-19",
+          "permalink": "https://www.instagram.com/reel/DcNsNvkTRD7/"
+        },
+        {
+          "views": 56690,
+          "date": "2026-08-18",
+          "permalink": "https://www.instagram.com/reel/DcLQT_1pnDi/"
+        },
+        {
+          "views": 49018,
+          "date": "2026-12-10",
+          "permalink": "https://www.instagram.com/reel/DgwqGpKJmFB/"
+        },
+        {
+          "views": 48084,
+          "date": "2026-12-09",
+          "permalink": "https://www.instagram.com/reel/DguFwsIzeNw/"
+        }
+      ]
     }
   ],
   "history": {
@@ -24861,6 +24981,30 @@
         "date": "2026-12-07",
         "eng_rate": 0.0,
         "avg_engagement": 0
+      }
+    ],
+    "7friendsfm": [
+      {
+        "date": "2026-12-15",
+        "view_median": 48122
+      }
+    ],
+    "girlsnight.story": [
+      {
+        "date": "2026-12-15",
+        "view_median": 137814
+      }
+    ],
+    "sundaymedia.kr": [
+      {
+        "date": "2026-12-15",
+        "view_median": 31978
+      }
+    ],
+    "smile_papa_s2": [
+      {
+        "date": "2026-12-15",
+        "view_median": 33224
       }
     ]
   }
