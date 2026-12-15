@@ -329,7 +329,7 @@ def main():
 
     # 수집 모드: engage(참여/5시) · video(조회수/8시) · all(전부/기본)
     mode = os.environ.get("COLLECT_MODE", "all").strip().lower()
-    if mode not in ("engage", "video", "all"):
+    if mode not in ("engage", "video", "all", "retry"):
         log(f"알 수 없는 COLLECT_MODE='{mode}' → 'all'로 진행")
         mode = "all"
     log(f"수집 모드: {mode}")
@@ -351,10 +351,22 @@ def main():
                    if (u in ENGAGE_ACCOUNTS) or (u not in VIDEO_ACCOUNTS)]
     elif mode == "video":
         targets = [u for u in all_targets if u in VIDEO_ACCOUNTS]
+    elif mode == "retry":
+        # 직전 저장분에서 레이트리밋으로 실패/스킵된 계정만 다시 수집
+        def _was_rl(c):
+            e = str(c.get("error") or "").lower()
+            return any(k in e for k in ("rate", "blocked", "skipped", "request limit", "막힘"))
+        rl_set = {u for u, c in prev_all.items() if _was_rl(c)}
+        targets = [u for u in all_targets if u in rl_set]
     else:
         targets = all_targets
     total = len(targets)
     log(f"모드 '{mode}' 대상 {total}개 (전체 {len(all_targets)}개)")
+    if mode == "retry":
+        log(f"재수집 대상(레이트리밋 실패분): {targets}")
+        if total == 0:
+            log("재수집할 레이트리밋 실패분이 없습니다. 기존 data.json 유지하고 종료.")
+            sys.exit(0)
 
     # 최종 출력 = 기존 전체를 깔고, 이번 런이 담당분만 갱신(나머지 계정·필드 보존)
     result = {u: c for u, c in prev_all.items()}
@@ -368,9 +380,12 @@ def main():
             want_reels, want_eng = False, True
         elif mode == "video":
             want_reels, want_eng = True, False
-        else:  # all
+        else:  # all · retry (계정 타입대로 필요한 지표를 모두 수집)
             want_reels = u in VIDEO_ACCOUNTS
             want_eng = (u in ENGAGE_ACCOUNTS) or (u not in VIDEO_ACCOUNTS)
+        # retry는 계정별로 '담당 지표만' 머지(다른 지표 보존). 그 외 모드는 기존 그대로.
+        emode = mode if mode != "retry" else (
+            "all" if (want_reels and want_eng) else ("video" if want_reels else "engage"))
         tag = " (겸용)" if (want_reels and want_eng) else (" (영상)" if want_reels else "")
         log(f"[{idx}/{total}] @{u}{tag} ...")
         res, err = fetch(u, since, now, want_reels, want_eng)
@@ -395,16 +410,16 @@ def main():
 
         rl_streak = 0
         s = summarize(u, res["followers"], res["items"], res["reels"], now)
-        result[u] = merge_into(result.get(u), s, mode)
+        result[u] = merge_into(result.get(u), s, emode)
         ok_count += 1
 
         # history: 그날 포인트에 담당 지표만 갱신(다른 지표는 기존 값 보존)
         day = next((dict(p) for p in history.get(u, []) if p.get("date") == today), {})
         day["date"] = today
-        if mode in ("engage", "all"):
+        if emode in ("engage", "all"):
             day["eng_rate"] = s["eng_rate"]
             day["avg_engagement"] = s["avg_engagement"]
-        if mode in ("video", "all"):
+        if emode in ("video", "all"):
             day["view_median"] = s["view_median"]
         pts = [p for p in history.get(u, []) if p.get("date") != today]
         pts.append(day)
