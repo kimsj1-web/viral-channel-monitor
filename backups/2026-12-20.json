@@ -1,0 +1,2092 @@
+{
+  "backup_date_kst": "2026-12-20",
+  "accounts": [
+    {
+      "id": "x01",
+      "name": "humor_yonggari",
+      "type": "image",
+      "price": 12
+    },
+    {
+      "id": "x02",
+      "name": "humor_ssul",
+      "type": "text",
+      "price": 11
+    },
+    {
+      "id": "x03",
+      "name": "365_hot",
+      "type": "image",
+      "price": 12
+    },
+    {
+      "id": "x05",
+      "name": "happy__pyeong",
+      "type": "text",
+      "price": 6
+    },
+    {
+      "id": "x07",
+      "name": "pangpang_one_",
+      "type": "text",
+      "price": 10
+    },
+    {
+      "id": "x09",
+      "name": "mamy014",
+      "type": "text",
+      "price": 13
+    },
+    {
+      "id": "x10",
+      "name": "mukddoonge",
+      "type": "image",
+      "price": 10
+    },
+    {
+      "id": "x11",
+      "name": "yes__jam_",
+      "type": "image",
+      "price": 13
+    },
+    {
+      "id": "x12",
+      "name": "pink_humor25",
+      "type": "image",
+      "price": 12
+    },
+    {
+      "id": "x13",
+      "name": "sksk1sksk0",
+      "type": "text",
+      "price": 13
+    },
+    {
+      "id": "x14",
+      "name": "pink_idolly",
+      "type": "image",
+      "price": 10
+    },
+    {
+      "id": "x15",
+      "name": "luna.humor",
+      "type": "image",
+      "price": 25
+    },
+    {
+      "id": "x16",
+      "name": "kutbba101",
+      "type": "image",
+      "price": 12
+    },
+    {
+      "id": "x17",
+      "name": "kkang_funny",
+      "type": "text",
+      "price": 8
+    },
+    {
+      "id": "x18",
+      "name": "apple_enter",
+      "type": "image",
+      "price": 10
+    },
+    {
+      "id": "x19",
+      "name": "text_pyeong",
+      "type": "text",
+      "price": 6
+    },
+    {
+      "id": "x20",
+      "name": "nato.zzal",
+      "type": "image",
+      "price": 15
+    },
+    {
+      "id": "x21",
+      "name": "hachuping_humor",
+      "type": "image",
+      "price": 15
+    },
+    {
+      "id": "x22",
+      "name": "zzalqueen",
+      "type": "image",
+      "price": 12
+    },
+    {
+      "id": "x23",
+      "name": "nato.tip",
+      "type": "image",
+      "price": 15
+    },
+    {
+      "id": "x24",
+      "name": "some2lve",
+      "type": "image",
+      "price": 15
+    },
+    {
+      "id": "x25",
+      "name": "one_day_humor_diary",
+      "type": "text",
+      "price": 13
+    },
+    {
+      "id": "x26",
+      "name": "wikitrip.kr",
+      "type": "text",
+      "price": 6
+    },
+    {
+      "id": "x27",
+      "name": "luv_l0v_0",
+      "type": "text",
+      "price": 6
+    },
+    {
+      "id": "x28",
+      "name": "jolly__humor",
+      "type": "image",
+      "price": 20
+    },
+    {
+      "id": "x29",
+      "name": "smile_king_s2",
+      "type": "image",
+      "price": 9
+    },
+    {
+      "id": "x31",
+      "name": "nato.iove",
+      "type": "image",
+      "price": 10
+    },
+    {
+      "id": "x32",
+      "name": "pisik_2",
+      "type": "text",
+      "price": 12
+    },
+    {
+      "id": "x33",
+      "name": "tree.tving",
+      "type": "image",
+      "price": 20
+    },
+    {
+      "id": "x34",
+      "name": "flower_pyeong",
+      "type": "text",
+      "price": 6
+    },
+    {
+      "id": "x35",
+      "name": "luna.besty",
+      "type": "image",
+      "price": 20
+    },
+    {
+      "id": "x36",
+      "name": "two_pyeong",
+      "type": "text",
+      "price": 6
+    },
+    {
+      "id": "x37",
+      "name": "malangping_zzal",
+      "type": "image",
+      "price": 25
+    },
+    {
+      "id": "x38",
+      "name": "humorphim",
+      "type": "image",
+      "price": 10
+    },
+    {
+      "id": "x39",
+      "name": "nato.humor",
+      "type": "image",
+      "price": 20
+    },
+    {
+      "id": "x40",
+      "name": "anavocado12345",
+      "type": "text",
+      "price": 6
+    },
+    {
+      "id": "x41",
+      "name": "guliguli_humor",
+      "type": "image",
+      "price": 15
+    },
+    {
+      "id": "x42",
+      "name": "ddonutping_zzal",
+      "type": "image",
+      "price": 25
+    },
+    {
+      "id": "x43",
+      "name": "happyhappy_pick",
+      "type": "image",
+      "price": 15
+    },
+    {
+      "id": "x44",
+      "name": "hahahohokiki6814",
+      "type": "image",
+      "price": 15
+    },
+    {
+      "id": "x45",
+      "name": "ho1y_time",
+      "type": "text",
+      "price": 6
+    },
+    {
+      "id": "x46",
+      "name": "good_tip_magazine",
+      "type": "image",
+      "price": 25
+    },
+    {
+      "id": "x47",
+      "name": "lime.now",
+      "type": "image",
+      "price": 10
+    },
+    {
+      "id": "x48",
+      "name": "ourdays_pick",
+      "type": "image",
+      "price": 10
+    },
+    {
+      "id": "mw0eqg151t8nm",
+      "name": "tree.zzal",
+      "type": "image",
+      "price": 25
+    },
+    {
+      "id": "mw0eqofh7v6nd",
+      "name": "pink_fun_diary",
+      "type": "image",
+      "price": 25
+    },
+    {
+      "id": "mw0escl2en221",
+      "name": "chachaping_zzal",
+      "type": "image",
+      "price": 25
+    },
+    {
+      "id": "mw0et5qy2ntm2",
+      "name": "hana.humor",
+      "type": "image",
+      "price": 25
+    },
+    {
+      "id": "mw0etbhf7j9pm",
+      "name": "nato.tving",
+      "type": "image",
+      "price": 25
+    },
+    {
+      "id": "mw0evddklsciz",
+      "name": "smile_today_s2",
+      "type": "image",
+      "price": 8
+    },
+    {
+      "id": "mw0evoec94b4t",
+      "name": "smile_life_s2",
+      "type": "image",
+      "price": 10
+    },
+    {
+      "id": "mwadm2okjj312",
+      "name": "nato.funny",
+      "type": "image",
+      "price": 15
+    },
+    {
+      "id": "mwae7m1o740o3",
+      "name": "nato.healing",
+      "type": "image",
+      "price": 15
+    },
+    {
+      "id": "mwae8487iffpa",
+      "name": "today_quest",
+      "type": "image",
+      "price": 13
+    },
+    {
+      "id": "mwae9x56iq20k",
+      "name": "lifebookcase",
+      "type": "text",
+      "price": 6
+    },
+    {
+      "id": "mwcyny06qq8r2",
+      "name": "flower_words03",
+      "type": "text",
+      "price": 6
+    },
+    {
+      "id": "mwdqwr1ezhmsl",
+      "name": "book_pyeong",
+      "type": "text",
+      "price": 6
+    },
+    {
+      "id": "mwemz893fl4dk",
+      "name": "laugh.34",
+      "type": "text",
+      "price": 13
+    },
+    {
+      "id": "mwn81djzqwnrx",
+      "name": "ee_pyeong",
+      "type": "text",
+      "price": 6
+    },
+    {
+      "id": "v01",
+      "name": "_humor.luck",
+      "type": "video",
+      "price": 10
+    },
+    {
+      "id": "v02",
+      "name": "enjoy_hit11",
+      "type": "video",
+      "price": 10
+    },
+    {
+      "id": "v03",
+      "name": "ppo_news",
+      "type": "video",
+      "price": 12
+    },
+    {
+      "id": "v04",
+      "name": "moonmoon.actor",
+      "type": "video",
+      "price": 10
+    },
+    {
+      "id": "v05",
+      "name": "smile_puppy_s2",
+      "type": "video",
+      "price": 8
+    },
+    {
+      "id": "v06",
+      "name": "moduhappy",
+      "type": "video",
+      "price": 6
+    },
+    {
+      "id": "v07",
+      "name": "orange__funny",
+      "type": "video",
+      "price": 10
+    },
+    {
+      "id": "v08",
+      "name": "ssapsori__yonggari",
+      "type": "video",
+      "price": 10
+    },
+    {
+      "id": "v09",
+      "name": "grape__paper",
+      "type": "video",
+      "price": 10
+    },
+    {
+      "id": "v10",
+      "name": "some2lve",
+      "type": "video",
+      "price": 15
+    },
+    {
+      "id": "v11",
+      "name": "smile_today_s2",
+      "type": "video",
+      "price": 8
+    },
+    {
+      "id": "v12",
+      "name": "humor_nyang",
+      "type": "video",
+      "price": 7
+    },
+    {
+      "id": "v13",
+      "name": "hana.tving",
+      "type": "video",
+      "price": 10
+    },
+    {
+      "id": "v15",
+      "name": "dding_box",
+      "type": "video",
+      "price": 30
+    },
+    {
+      "id": "v16",
+      "name": "luna.djing",
+      "type": "video",
+      "price": 30
+    },
+    {
+      "id": "v17",
+      "name": "smile_miso_s2",
+      "type": "video",
+      "price": 8
+    },
+    {
+      "id": "v18",
+      "name": "video.1989__",
+      "type": "video",
+      "price": 10
+    },
+    {
+      "id": "v19",
+      "name": "smile_ggobuk_s2",
+      "type": "video",
+      "price": 9
+    },
+    {
+      "id": "v20",
+      "name": "smile_haha_s2",
+      "type": "video",
+      "price": 9
+    },
+    {
+      "id": "v21",
+      "name": "hachuping_humor",
+      "type": "video",
+      "price": 15
+    },
+    {
+      "id": "v23",
+      "name": "good_tip_magazine",
+      "type": "video",
+      "price": 25
+    },
+    {
+      "id": "v24",
+      "name": "bibimbap__zip",
+      "type": "video",
+      "price": 30
+    },
+    {
+      "id": "v26",
+      "name": "smile_life_s2",
+      "type": "video",
+      "price": 10
+    },
+    {
+      "id": "mwvrn6lr2nwid",
+      "name": "dotori_channel",
+      "type": "video",
+      "price": 40
+    },
+    {
+      "id": "mwvrnvu2dwmfj",
+      "name": "luna.player",
+      "type": "video",
+      "price": 40
+    },
+    {
+      "id": "mwvrodm33hdil",
+      "name": "one_star_video",
+      "type": "video",
+      "price": 40
+    },
+    {
+      "id": "mwvrott6663kx",
+      "name": "showing_box",
+      "type": "video",
+      "price": 35
+    },
+    {
+      "id": "v27",
+      "name": "tteokbokki__zip",
+      "type": "video",
+      "price": 35
+    },
+    {
+      "id": "v28",
+      "name": "happing_box",
+      "type": "video",
+      "price": 35
+    },
+    {
+      "id": "v29",
+      "name": "hana.zzal",
+      "type": "video",
+      "price": 30
+    },
+    {
+      "id": "v30",
+      "name": "luna.humor",
+      "type": "video",
+      "price": 25
+    },
+    {
+      "id": "v31",
+      "name": "malangping_zzal",
+      "type": "video",
+      "price": 25
+    },
+    {
+      "id": "v32",
+      "name": "chachaping_zzal",
+      "type": "video",
+      "price": 25
+    },
+    {
+      "id": "v33",
+      "name": "comedy.1989__",
+      "type": "video",
+      "price": 25
+    },
+    {
+      "id": "v34",
+      "name": "hana.humor",
+      "type": "video",
+      "price": 25
+    },
+    {
+      "id": "v35",
+      "name": "nato.tving",
+      "type": "video",
+      "price": 25
+    },
+    {
+      "id": "v36",
+      "name": "tree.tving",
+      "type": "video",
+      "price": 20
+    },
+    {
+      "id": "v38",
+      "name": "ourdays_pick",
+      "type": "video",
+      "price": 10
+    },
+    {
+      "id": "v39",
+      "name": "time_holy",
+      "type": "video",
+      "price": 12
+    },
+    {
+      "id": "mwvseg9hxfvnc",
+      "name": "me_in.tong",
+      "type": "video",
+      "price": 35
+    },
+    {
+      "id": "mwvsf0j14wgrw",
+      "name": "tving_box",
+      "type": "video",
+      "price": 30
+    },
+    {
+      "id": "mwvshfqhv5kku",
+      "name": "happyhappy_up",
+      "type": "video",
+      "price": 10
+    },
+    {
+      "id": "mwvskg05d6g6p",
+      "name": "luna.besty",
+      "type": "video",
+      "price": 20
+    },
+    {
+      "id": "mwvsn2fxkkl10",
+      "name": "smile_king_s2",
+      "type": "video",
+      "price": 9
+    },
+    {
+      "id": "mwvsn72b8jl6n",
+      "name": "humor_yonggari",
+      "type": "video",
+      "price": 12
+    },
+    {
+      "id": "mwvsnbvj9xmau",
+      "name": "365_hot",
+      "type": "video",
+      "price": 12
+    },
+    {
+      "id": "mwvsnq0rvcfdi",
+      "name": "me_in.tong",
+      "type": "image",
+      "price": 25
+    },
+    {
+      "id": "mwvthss00orfx",
+      "name": "yaho.archive",
+      "type": "video",
+      "price": 15
+    },
+    {
+      "id": "mwvtja4mxprg5",
+      "name": "nato.zzal",
+      "type": "video",
+      "price": 15
+    },
+    {
+      "id": "mwvtjeuyhm0fz",
+      "name": "nato.tip",
+      "type": "video",
+      "price": 15
+    },
+    {
+      "id": "mwvtjjhmu3ykd",
+      "name": "nato.healing",
+      "type": "video",
+      "price": 15
+    },
+    {
+      "id": "mwvtjp48ghkki",
+      "name": "posilping_humor",
+      "type": "video",
+      "price": 15
+    },
+    {
+      "id": "mwvtjsymylkq3",
+      "name": "shashaping_humor",
+      "type": "video",
+      "price": 15
+    },
+    {
+      "id": "mwvtkn5u2myl1",
+      "name": "jolly__humor",
+      "type": "video",
+      "price": 20
+    },
+    {
+      "id": "mwvtkvowwtqdw",
+      "name": "luna.daily__",
+      "type": "video",
+      "price": 20
+    },
+    {
+      "id": "mwvtl1t63eegg",
+      "name": "luna.tip",
+      "type": "video",
+      "price": 20
+    },
+    {
+      "id": "mwvtluw2vv3ou",
+      "name": "tree.zzal",
+      "type": "video",
+      "price": 25
+    },
+    {
+      "id": "mwvtm0p2k1zgm",
+      "name": "yellow_fun_diary",
+      "type": "video",
+      "price": 25
+    },
+    {
+      "id": "mwvtmtc00gjwl",
+      "name": "blue_fun_diary",
+      "type": "video",
+      "price": 25
+    },
+    {
+      "id": "mwvtmyak24mzu",
+      "name": "pink_fun_diary",
+      "type": "video",
+      "price": 25
+    },
+    {
+      "id": "mwvtne6y43tmf",
+      "name": "green_fun_diary",
+      "type": "video",
+      "price": 25
+    },
+    {
+      "id": "mwvtni5c4olda",
+      "name": "purple_fun_diary",
+      "type": "video",
+      "price": 25
+    },
+    {
+      "id": "mwvtoczg7tjuu",
+      "name": "kuja.bear",
+      "type": "video",
+      "price": 4
+    },
+    {
+      "id": "mwvtoijgi8mdz",
+      "name": "kuja.tiger",
+      "type": "video",
+      "price": 4
+    },
+    {
+      "id": "mwvtp5dk7w9vh",
+      "name": "kuja.frog",
+      "type": "video",
+      "price": 4
+    },
+    {
+      "id": "mwvtpbky1pphd",
+      "name": "kuja.dog",
+      "type": "video",
+      "price": 4
+    },
+    {
+      "id": "mwvtpfsg3sine",
+      "name": "kuja.monkey",
+      "type": "video",
+      "price": 4
+    },
+    {
+      "id": "mwvtpl82g5ze5",
+      "name": "kuja.penguin",
+      "type": "video",
+      "price": 4
+    },
+    {
+      "id": "mwvtqbswkwbjp",
+      "name": "ddonutping_zzal",
+      "type": "video",
+      "price": 25
+    },
+    {
+      "id": "mwvtrgm62sfhw",
+      "name": "laugh.34",
+      "type": "video",
+      "price": 13
+    },
+    {
+      "id": "mwvtzf7odriwa",
+      "name": "pangpang_one_",
+      "type": "video",
+      "price": 10
+    },
+    {
+      "id": "mwvtzusuum5gf",
+      "name": "mukddoonge",
+      "type": "video",
+      "price": 10
+    },
+    {
+      "id": "mwvu0ixycf113",
+      "name": "smile_friend_s2",
+      "type": "video",
+      "price": 8
+    },
+    {
+      "id": "mwyr7fl8cgx0r",
+      "name": "7friendsfm",
+      "type": "video",
+      "price": 30
+    },
+    {
+      "id": "mwyrhb9uizzok",
+      "name": "girlsnight.story",
+      "type": "video",
+      "price": 30
+    },
+    {
+      "id": "mwyrivyyw00o4",
+      "name": "sundaymedia.kr",
+      "type": "video",
+      "price": 30
+    },
+    {
+      "id": "mx8p1wf2g951g",
+      "name": "smile_papa_s2",
+      "type": "video",
+      "price": 8
+    },
+    {
+      "id": "mxo2z54ankvwt",
+      "name": "time_holy",
+      "type": "image",
+      "price": 12
+    }
+  ],
+  "company_overrides": {
+    "365_hot": "굿띵투유",
+    "mamy014": "굿띵투유",
+    "pisik_2": "굿띵투유",
+    "kuja.dog": "해피곰돌이",
+    "laugh.34": "굿띵투유",
+    "lime.now": "스튜디오 엔터",
+    "luna.tip": "루나앤코코",
+    "nato.tip": "루나앤코코",
+    "ppo_news": "업크루",
+    "some2lve": "아택",
+    "dding_box": "루나앤코코",
+    "ee_pyeong": "동후작가",
+    "hana.zzal": "루나앤코코",
+    "ho1y_time": "동후작가",
+    "humorphim": "업크루",
+    "kuja.bear": "해피곰돌이",
+    "kuja.frog": "해피곰돌이",
+    "kutbba101": "굿띵투유",
+    "luv_l0v_0": "동후작가",
+    "moduhappy": "모두의행복",
+    "nato.iove": "루나앤코코",
+    "nato.zzal": "루나앤코코",
+    "time_holy": "굿띵투유",
+    "tree.zzal": "루나앤코코",
+    "tving_box": "루나앤코코",
+    "yes__jam_": "굿띵투유",
+    "zzalqueen": "업크루",
+    "7friendsfm": "7friendsfm",
+    "hana.humor": "루나앤코코",
+    "hana.tving": "루나앤코코",
+    "humor_ssul": "굿띵투유",
+    "kuja.tiger": "해피곰돌이",
+    "luna.besty": "루나앤코코",
+    "luna.djing": "루나앤코코",
+    "luna.humor": "루나앤코코",
+    "me_in.tong": "미인통",
+    "mukddoonge": "굿띵투유",
+    "nato.funny": "루나앤코코",
+    "nato.humor": "루나앤코코",
+    "nato.tving": "루나앤코코",
+    "sksk1sksk0": "굿띵투유",
+    "tree.tving": "루나앤코코",
+    "two_pyeong": "동후작가",
+    "_humor.luck": "업크루",
+    "apple_enter": "업크루",
+    "book_pyeong": "동후작가",
+    "enjoy_hit11": "업크루",
+    "happing_box": "루나앤코코",
+    "humor_nyang": "아택",
+    "kkang_funny": "트렌드 연구소",
+    "kuja.monkey": "해피곰돌이",
+    "luna.player": "루나앤코코",
+    "pink_idolly": "업크루",
+    "showing_box": "루나앤코코",
+    "text_pyeong": "동후작가",
+    "today_quest": "굿띵투유",
+    "wikitrip.kr": "동후작가",
+    "grape__paper": "루나앤코코",
+    "jolly__humor": "루나앤코코",
+    "kuja.penguin": "해피곰돌이",
+    "lifebookcase": "동후작가",
+    "luna.daily__": "루나앤코코",
+    "nato.healing": "루나앤코코",
+    "ourdays_pick": "아택",
+    "pink_humor25": "업크루",
+    "video.1989__": "루나앤코코",
+    "yaho.archive": "야호아카이브",
+    "bibimbap__zip": "루나앤코코",
+    "comedy.1989__": "루나앤코코",
+    "flower_pyeong": "동후작가",
+    "happy__pyeong": "동후작가",
+    "happyhappy_up": "업크루",
+    "orange__funny": "루나앤코코",
+    "pangpang_one_": "굿띵투유",
+    "smile_haha_s2": "아택",
+    "smile_king_s2": "아택",
+    "smile_life_s2": "아택",
+    "smile_miso_s2": "아택",
+    "smile_papa_s2": "아택",
+    "anavocado12345": "동후작가",
+    "blue_fun_diary": "루나앤코코",
+    "dotori_channel": "루나앤코코",
+    "flower_words03": "동후작가",
+    "guliguli_humor": "업크루",
+    "humor_yonggari": "굿띵투유",
+    "moonmoon.actor": "업크루",
+    "one_star_video": "루나앤코코",
+    "pink_fun_diary": "루나앤코코",
+    "smile_puppy_s2": "아택",
+    "smile_today_s2": "아택",
+    "sundaymedia.kr": "7friendsfm",
+    "chachaping_zzal": "루나앤코코",
+    "ddonutping_zzal": "루나앤코코",
+    "green_fun_diary": "루나앤코코",
+    "hachuping_humor": "루나앤코코",
+    "happyhappy_pick": "업크루",
+    "malangping_zzal": "루나앤코코",
+    "posilping_humor": "루나앤코코",
+    "smile_friend_s2": "아택",
+    "smile_ggobuk_s2": "아택",
+    "tteokbokki__zip": "루나앤코코",
+    "girlsnight.story": "7friendsfm",
+    "hahahohokiki6814": "굿띵투유",
+    "purple_fun_diary": "루나앤코코",
+    "shashaping_humor": "루나앤코코",
+    "yellow_fun_diary": "루나앤코코",
+    "good_tip_magazine": "루나앤코코",
+    "ssapsori__yonggari": "굿띵투유",
+    "one_day_humor_diary": "굿띵투유"
+  },
+  "plans": {
+    "plan:2026-11-19": {
+      "date": "2026-11-19",
+      "materials": [
+        {
+          "id": "mwn7ncwr23fvf",
+          "slots": [
+            "x22",
+            "x18",
+            "x42",
+            "x48",
+            "x46",
+            "x01",
+            "x20",
+            "x40",
+            "mwcyny06qq8r2",
+            "x26",
+            "x25",
+            "x45"
+          ]
+        },
+        {
+          "id": "mwn7ncwrzesm3",
+          "slots": [
+            "x43",
+            "mw0et5qy2ntm2",
+            "x38",
+            "x11",
+            "mw0eqg151t8nm",
+            "x10",
+            "mwn81djzqwnrx",
+            "x36",
+            "x05",
+            "x19",
+            "mwae9fjfuq3pp",
+            "x23"
+          ]
+        },
+        {
+          "id": "mwn7ncwr45t9k",
+          "slots": [
+            "x14",
+            "mw0etbhf7j9pm",
+            "x12",
+            "x16",
+            "x28",
+            "x21",
+            "mwadm2okjj312",
+            "x07",
+            "x27",
+            "x17",
+            "x13",
+            "x09"
+          ]
+        },
+        {
+          "id": "mwn7ncwrgauqa",
+          "slots": [
+            "x47",
+            "x15",
+            "x03",
+            "mw0eqofh7v6nd",
+            "x44",
+            "x41",
+            "mwae8487iffpa",
+            "mwdqwr1ezhmsl",
+            "mwemz893fl4dk",
+            "x34",
+            "x32",
+            "x02"
+          ]
+        },
+        {
+          "id": "mwn7ncwrgchtk",
+          "slots": [
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    "plan:2026-11-03": {
+      "date": "2026-11-03",
+      "materials": [
+        {
+          "id": "mvzyvemclal5o",
+          "slots": [
+            "x42",
+            "x48",
+            "x45",
+            "x13"
+          ]
+        },
+        {
+          "id": "mvzyvemc3g1ri",
+          "slots": [
+            "x22",
+            "x43",
+            "x02",
+            "x25"
+          ]
+        }
+      ]
+    },
+    "plan:2026-11-05": {
+      "date": "2026-11-05",
+      "materials": [
+        {
+          "id": "mw38ghkxhldy3",
+          "slots": [
+            "x22",
+            "x39",
+            "x45",
+            "x25"
+          ]
+        },
+        {
+          "id": "mw38ghkxc4lea",
+          "slots": [
+            "x01",
+            "x46",
+            "x19",
+            "x32"
+          ]
+        },
+        {
+          "id": "mw38ghkx7isyi",
+          "slots": [
+            "x43",
+            "mw0eqofh7v6nd",
+            "x13",
+            "x40"
+          ]
+        },
+        {
+          "id": "mw38ghkxfzdbg",
+          "slots": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "id": "mw38ghkxovmaz",
+          "slots": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "id": "mw38ghkxetvn7",
+          "slots": [
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    "plan:2026-11-06": {
+      "date": "2026-11-06",
+      "materials": [
+        {
+          "id": "mw4m6sdn4b8gt",
+          "slots": [
+            "x14",
+            "x35",
+            "x13",
+            "x34"
+          ]
+        },
+        {
+          "id": "mw4m6sdn6onxz",
+          "slots": [
+            "x12",
+            "mw0et5qy2ntm2",
+            "x19",
+            "x09"
+          ]
+        },
+        {
+          "id": "mw4m6sdno7bha",
+          "slots": [
+            "x38",
+            "x15",
+            "x45",
+            "x07"
+          ]
+        },
+        {
+          "id": "mw4m6sdnmyyxu",
+          "slots": [
+            "mw0etbhf7j9pm",
+            "x03",
+            null,
+            null
+          ]
+        },
+        {
+          "id": "mw4m6sdn802lk",
+          "slots": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "id": "mw4m6sdndzqzj",
+          "slots": [
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    "plan:2026-11-04": {
+      "date": "2026-11-04",
+      "materials": [
+        {
+          "id": "mw1k6zh06oyfx",
+          "slots": [
+            "x16",
+            "x22",
+            "x02",
+            "x09"
+          ]
+        },
+        {
+          "id": "mw1k6zh0q2prj",
+          "slots": [
+            "x28",
+            "x43",
+            "x25",
+            "x13"
+          ]
+        }
+      ]
+    },
+    "plan:2026-11-09": {
+      "date": "2026-11-09",
+      "materials": [
+        {
+          "id": "mw8ljyhi8hizw",
+          "slots": [
+            "x14",
+            "x18",
+            "x07",
+            "x32"
+          ]
+        },
+        {
+          "id": "mw8ljyhidox5l",
+          "slots": [
+            "x22",
+            "x12",
+            "x45",
+            "x19"
+          ]
+        }
+      ]
+    },
+    "plan:2026-11-20": {
+      "date": "2026-11-20",
+      "materials": []
+    },
+    "plan:2026-11-10": {
+      "date": "2026-11-10",
+      "materials": [
+        {
+          "id": "mw9wqax20d2q6",
+          "slots": [
+            "x22",
+            "x01",
+            "x38",
+            "x11",
+            "mwadm2okjj312",
+            "mwae8487iffpa",
+            "mwae9fjfuq3pp",
+            "x34",
+            "x07",
+            "x36",
+            "x40",
+            "x19",
+            "x15",
+            null,
+            null
+          ]
+        },
+        {
+          "id": "mw9wqax2o1jix",
+          "slots": [
+            "x47",
+            "x44",
+            "x24",
+            "x43",
+            "mwae7m1o740o3",
+            "x12",
+            "mwae9x56iq20k",
+            "x09",
+            "x13",
+            "x25",
+            "x02",
+            "x45",
+            "x42",
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    "plan:2026-11-23": {
+      "date": "2026-11-23",
+      "materials": [
+        {
+          "id": "mws8qctqh2hsf",
+          "slots": [
+            "x46",
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "id": "mws8qctqo575m",
+          "slots": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "id": "mws8qctqru9r5",
+          "slots": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "id": "mws8qctqmqoto",
+          "slots": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "id": "mws8qctqcri9f",
+          "slots": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "id": "mws8qctqjsq7x",
+          "slots": [
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    "plan:2026-11-25": {
+      "date": "2026-11-25",
+      "materials": []
+    },
+    "plan:2026-11-30": {
+      "date": "2026-11-30",
+      "materials": [
+        {
+          "id": "mx2w2q6arro9g",
+          "slots": [
+            "mwvrodm33hdil",
+            "mwvtkn5u2myl1",
+            "mwvrott6663kx",
+            "v35",
+            "v38",
+            "v36"
+          ]
+        },
+        {
+          "id": "mx2w2q6acgb7u",
+          "slots": [
+            "mwvrnvu2dwmfj",
+            "v27",
+            "mwvtkvowwtqdw",
+            "mwvtl1t63eegg",
+            "mwvskg05d6g6p",
+            "mwvtjp48ghkki"
+          ]
+        }
+      ]
+    },
+    "plan:2026-12-03": {
+      "date": "2026-12-03",
+      "materials": [
+        {
+          "id": "mx6vk7cdc7bwh",
+          "slots": [
+            "mwvtjjhmu3ykd",
+            "v24",
+            "v06",
+            null
+          ]
+        },
+        {
+          "id": "mx6vk7gqsm6c1",
+          "slots": [
+            "v15",
+            "v20",
+            null,
+            "mwvsn2fxkkl10"
+          ]
+        }
+      ]
+    },
+    "plan:2026-12-01": {
+      "date": "2026-12-01",
+      "materials": [
+        {
+          "id": "mx3hayrla1ylq",
+          "slots": [
+            "mwvrodm33hdil",
+            "mwvrott6663kx",
+            "mwvtmtc00gjwl",
+            "v30",
+            "mwvskg05d6g6p",
+            "v19"
+          ]
+        },
+        {
+          "id": "mx4caeaf9dvsj",
+          "slots": [
+            "mwvrn6lr2nwid",
+            "v16",
+            "mwvtne6y43tmf",
+            "v32",
+            "mwvtl1t63eegg",
+            "v20"
+          ]
+        },
+        {
+          "id": "mx4caejd6z0ze",
+          "slots": [
+            "mwvrnvu2dwmfj",
+            "mwvsf0j14wgrw",
+            "v35",
+            "mwvtmyak24mzu",
+            "mwvtkn5u2myl1",
+            "v26"
+          ]
+        },
+        {
+          "id": "mx4caess43l8l",
+          "slots": [
+            "v27",
+            "v28",
+            "v34",
+            "mwvtni5c4olda",
+            "mwvtkvowwtqdw",
+            "mwvsn2fxkkl10"
+          ]
+        }
+      ]
+    },
+    "plan:2026-11-26": {
+      "date": "2026-11-26",
+      "materials": [
+        {
+          "id": "mwwslxcmoq6ar",
+          "slots": [
+            "mwvrodm33hdil",
+            "v19",
+            "mwvtjsymylkq3",
+            "mwvtm0p2k1zgm",
+            "mwvtl1t63eegg",
+            "v35",
+            "mwvrnvu2dwmfj"
+          ]
+        },
+        {
+          "id": "mwwslxlstzgb5",
+          "slots": [
+            "v28",
+            "v39",
+            "mwvtja4mxprg5",
+            "mwvtkvowwtqdw",
+            "mwvtmyak24mzu",
+            "mwvtmtc00gjwl",
+            "v15"
+          ]
+        },
+        {
+          "id": "mwwslxwfdel5d",
+          "slots": [
+            "mwvtqbswkwbjp",
+            "v36",
+            "mwvtjp48ghkki",
+            "v16",
+            "v23",
+            "v34",
+            "v29"
+          ]
+        },
+        {
+          "id": "mwwslydiwzbwu",
+          "slots": [
+            "mwvtluw2vv3ou",
+            "v21",
+            "mwvtjjhmu3ykd",
+            "mwvtkn5u2myl1",
+            "mwvtni5c4olda",
+            "mwvtne6y43tmf",
+            "v27"
+          ]
+        }
+      ]
+    },
+    "plan:2026-11-11": {
+      "date": "2026-11-11",
+      "materials": [
+        {
+          "id": "mwbdqbyxqldr4",
+          "slots": [
+            "mw0et5qy2ntm2",
+            "x01",
+            "x46",
+            "x23",
+            "x38",
+            "x47",
+            "x09",
+            "x26",
+            "x40",
+            "x32",
+            "x02",
+            "x45"
+          ]
+        },
+        {
+          "id": "mwbdqbyxa5dwa",
+          "slots": [
+            "mw0eqofh7v6nd",
+            "x10",
+            "x42",
+            "x14",
+            "x12",
+            "x43",
+            "x36",
+            "x05",
+            "x25",
+            "x27",
+            "x34",
+            "x13"
+          ]
+        },
+        {
+          "id": "mwbdqbyx3huxu",
+          "slots": [
+            "x15",
+            "x48",
+            "x19",
+            "x07"
+          ]
+        }
+      ]
+    },
+    "plan:2026-11-12": {
+      "date": "2026-11-12",
+      "materials": [
+        {
+          "id": "mwcbauosm7fl2",
+          "slots": [
+            "x15",
+            "x41",
+            "x37",
+            "x35",
+            "x11",
+            "x09",
+            "x45",
+            "x17",
+            "x40",
+            "x32",
+            "x26",
+            "x44",
+            null,
+            null
+          ]
+        },
+        {
+          "id": "mwcbauosr6440",
+          "slots": [
+            "x48",
+            "x47",
+            "mw0escl2en221",
+            "x01",
+            "x07",
+            "x25",
+            "x02",
+            "x05",
+            "x36",
+            "x27",
+            "mw0et5qy2ntm2",
+            "x12",
+            null,
+            null
+          ]
+        },
+        {
+          "id": "mwcbauositrvi",
+          "slots": [
+            "x46",
+            "x22",
+            "x28",
+            "x43",
+            "x13",
+            "mwcyny06qq8r2",
+            "x19",
+            "mwae9fjfuq3pp"
+          ]
+        }
+      ]
+    },
+    "plan:2026-11-13": {
+      "date": "2026-11-13",
+      "materials": [
+        {
+          "id": "mwesu99pb0f9z",
+          "slots": [
+            "x14",
+            "x18",
+            "mw0etbhf7j9pm",
+            "x37",
+            "x45",
+            "x13",
+            "x05",
+            "mwcyny06qq8r2"
+          ]
+        }
+      ]
+    },
+    "plan:2026-11-24": {
+      "date": "2026-11-24",
+      "materials": [
+        {
+          "id": "mwu6q8ul8typt",
+          "slots": [
+            "v03",
+            "v16",
+            "v20",
+            "v22",
+            null
+          ]
+        },
+        {
+          "id": "mwu77yhx4zi8e",
+          "slots": [
+            "x42",
+            "x15",
+            "x13",
+            "x32"
+          ]
+        }
+      ]
+    },
+    "plan:2026-11-16": {
+      "date": "2026-11-16",
+      "materials": [
+        {
+          "id": "mwiwl4nd9uui2",
+          "slots": [
+            "x22",
+            "x43",
+            "x46",
+            "x41",
+            "x38",
+            "mw0etbhf7j9pm",
+            "x40",
+            "x07",
+            "mwdqwr1ezhmsl",
+            "x13",
+            "mwcyny06qq8r2",
+            "x45"
+          ]
+        }
+      ]
+    },
+    "plan:2026-12-04": {
+      "date": "2026-12-04",
+      "materials": [
+        {
+          "id": "mx8ckxvezaynf",
+          "slots": [
+            "v28",
+            "v19",
+            "v12",
+            null
+          ]
+        },
+        {
+          "id": "mx8ckxvepda1s",
+          "slots": [
+            "mwvtjsymylkq3",
+            "v16",
+            "v05",
+            null
+          ]
+        }
+      ]
+    },
+    "plan:2026-12-15": {
+      "date": "2026-12-15",
+      "materials": [
+        {
+          "id": "mxo3p6bm1i31z",
+          "slots": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "id": "mxo3p6bm4c9jj",
+          "slots": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "id": "mxo3p6bmvnorp",
+          "slots": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "id": "mxo3p6bmupe7n",
+          "slots": [
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    "plan:2026-12-02": {
+      "date": "2026-12-02",
+      "materials": [
+        {
+          "id": "mx5rn5ncf7a9v",
+          "slots": [
+            "mwvrott6663kx",
+            "v35",
+            "mwvtkn5u2myl1",
+            "mwvtl1t63eegg"
+          ]
+        }
+      ]
+    },
+    "plan:2026-12-08": {
+      "date": "2026-12-08",
+      "materials": [
+        {
+          "id": "mxe8vda7thjx9",
+          "slots": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "id": "mxe8vda7zw30f",
+          "slots": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "id": "mxe8vda7e5kqm",
+          "date": "2026-12-07",
+          "slots": [
+            "mw0et5qy2ntm2",
+            "x36",
+            "mwae9x56iq20k",
+            "x40",
+            "x25"
+          ]
+        },
+        {
+          "id": "mxe8vda7nvnvn",
+          "slots": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "id": "mxe8vda7d1b8o",
+          "slots": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "id": "mxe8vda7vudq0",
+          "slots": [
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    "plan:2026-12-17": {
+      "date": "2026-12-17",
+      "materials": [
+        {
+          "id": "mxquodzucdmub",
+          "date": "2026-12-18",
+          "slots": [
+            "mw0et5qy2ntm2",
+            "x47",
+            "mwcyny06qq8r2",
+            "x32",
+            null,
+            null
+          ]
+        },
+        {
+          "id": "mxquodzu99uu3",
+          "date": "2026-12-18",
+          "slots": [
+            "x43",
+            "x12",
+            "x13",
+            "x09"
+          ]
+        },
+        {
+          "id": "mxquodzuc27hr",
+          "slots": [
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    "plan:2026-12-18": {
+      "date": "2026-12-18",
+      "materials": [
+        {
+          "id": "mxsm28bd8kews",
+          "slots": [
+            "mw0et5qy2ntm2",
+            "x47",
+            "mwcyny06qq8r2",
+            "x09"
+          ]
+        },
+        {
+          "id": "mxsm28bdmiwx6",
+          "slots": [
+            "x43",
+            "x12",
+            "x13",
+            "x32"
+          ]
+        },
+        {
+          "id": "mxsm28bdbw2uc",
+          "slots": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "id": "mxsm28bdu9jgs",
+          "slots": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "id": "mxsm28bdqehw3",
+          "slots": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "id": "mxsm28bdhed1o",
+          "slots": [
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    "plan:2026-12-11": {
+      "date": "2026-12-11",
+      "materials": [
+        {
+          "id": "mxi88m6j2hapv",
+          "slots": [
+            "mwvsnq0rvcfdi",
+            "x14",
+            "x47",
+            "x22"
+          ]
+        },
+        {
+          "id": "mxi88m6jkx150",
+          "slots": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "id": "mxi88m6jnfmky",
+          "slots": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "id": "mxi88m6jinhmg",
+          "slots": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "id": "mxi88m6jttqmb",
+          "slots": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "id": "mxi88m6ke0234",
+          "slots": [
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    "plan:2026-11-27": {
+      "date": "2026-11-27",
+      "materials": [
+        {
+          "id": "mwy8td9b7uy06",
+          "slots": [
+            "mwvrnvu2dwmfj",
+            "v24",
+            "mwvtm0p2k1zgm",
+            "mwvtjjhmu3ykd",
+            "mwvtjeuyhm0fz",
+            "v35",
+            "v30"
+          ]
+        },
+        {
+          "id": "mwy8td9b9jpvz",
+          "date": "",
+          "slots": [
+            "v28",
+            "v32",
+            "mwvtqbswkwbjp",
+            "mwvtkn5u2myl1",
+            "v34",
+            "v15",
+            "mwvtjp48ghkki"
+          ]
+        },
+        {
+          "id": "mwy8td9b0pqn0",
+          "slots": [
+            "v27",
+            "v29",
+            "v23",
+            "v33",
+            "mwvtja4mxprg5",
+            "v31",
+            "v36"
+          ]
+        },
+        {
+          "id": "mwy8td9bud7nh",
+          "slots": [
+            "v16",
+            "mwvsf0j14wgrw",
+            "mwvtni5c4olda",
+            "mwvtl1t63eegg",
+            "mwvtjsymylkq3",
+            "mwvskg05d6g6p",
+            "mwvtluw2vv3ou"
+          ]
+        },
+        {
+          "id": "mwy8td9b701f2",
+          "date": "2026-11-28",
+          "slots": [
+            "mwvrodm33hdil",
+            "v34",
+            "v30",
+            "v36",
+            "mwvtjp48ghkki",
+            "mwvrnvu2dwmfj",
+            "v38"
+          ]
+        },
+        {
+          "id": "mwy8td9bstrlk",
+          "date": "2026-11-28",
+          "slots": [
+            "mwvrn6lr2nwid",
+            "v35",
+            "mwvtmyak24mzu",
+            "mwvskg05d6g6p",
+            "v21",
+            "mwvtkn5u2myl1",
+            "mwvtm0p2k1zgm"
+          ]
+        },
+        {
+          "id": "mwymoy3qyi2g9",
+          "date": "2026-11-28",
+          "slots": [
+            "mwvrott6663kx",
+            "mwvtmtc00gjwl",
+            "v31",
+            "v28",
+            "mwvtjjhmu3ykd",
+            "v33",
+            "mwvtl1t63eegg"
+          ]
+        },
+        {
+          "id": "mwymoyeknjjkm",
+          "date": "2026-11-28",
+          "slots": [
+            "v15",
+            "mwvtne6y43tmf",
+            "mwvtluw2vv3ou",
+            "mwvtkvowwtqdw",
+            "v10",
+            "v27",
+            "mwvsn72b8jl6n"
+          ]
+        },
+        {
+          "id": "mwymoypua1be3",
+          "date": "2026-11-29",
+          "slots": [
+            "mwvrn6lr2nwid",
+            "v16",
+            "v29",
+            "v35",
+            "v30",
+            "v18",
+            "mwvtkvowwtqdw"
+          ]
+        },
+        {
+          "id": "mwymoyyyfwhkc",
+          "date": "2026-11-29",
+          "slots": [
+            "mwvrodm33hdil",
+            "v15",
+            "mwvtne6y43tmf",
+            "mwvtmtc00gjwl",
+            "mwvtmyak24mzu",
+            "v39",
+            "v21"
+          ]
+        },
+        {
+          "id": "mwympaidckcft",
+          "date": "2026-11-29",
+          "slots": [
+            "mwvrnvu2dwmfj",
+            "v28",
+            "v34",
+            "v32",
+            "v23",
+            "mwvtja4mxprg5",
+            "mwvtjp48ghkki"
+          ]
+        },
+        {
+          "id": "mwympao74igzn",
+          "date": "2026-11-29",
+          "slots": [
+            "mwvrott6663kx",
+            "v27",
+            "mwvsf0j14wgrw",
+            "v24",
+            "mwvtni5c4olda",
+            "v20",
+            "v26"
+          ]
+        }
+      ]
+    }
+  }
+}
